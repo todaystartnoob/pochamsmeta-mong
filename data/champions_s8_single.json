@@ -2,362 +2,554 @@
   "season": "M-8",
   "season_number": 8,
   "rule": "single",
-  "updated_at": "2026-12-02 22:09:53",
-  "team_count": 33,
+  "updated_at": "2026-12-04 00:22:56",
+  "team_count": 120,
   "usage": [
     {
       "id": "0445-00",
       "name": "한카리아스",
-      "count": 18,
-      "rate": 54.55
+      "count": 61,
+      "rate": 50.83
     },
     {
       "id": "0730-00",
       "name": "누리레느",
-      "count": 10,
-      "rate": 30.3
-    },
-    {
-      "id": "0778-00",
-      "name": "따라큐",
-      "count": 8,
-      "rate": 24.24
-    },
-    {
-      "id": "0006-00",
-      "name": "리자몽",
-      "count": 8,
-      "rate": 24.24
-    },
-    {
-      "id": "0902-00",
-      "name": "대쓰여너",
-      "count": 7,
-      "rate": 21.21
+      "count": 39,
+      "rate": 32.5
     },
     {
       "id": "1018-00",
       "name": "브리두라스",
-      "count": 7,
-      "rate": 21.21
-    },
-    {
-      "id": "0149-00",
-      "name": "망나뇽",
-      "count": 6,
-      "rate": 18.18
-    },
-    {
-      "id": "0450-00",
-      "name": "하마돈",
-      "count": 6,
-      "rate": 18.18
-    },
-    {
-      "id": "0823-00",
-      "name": "아머까오",
-      "count": 6,
-      "rate": 18.18
-    },
-    {
-      "id": "0670-05",
-      "name": "플라엣테",
-      "count": 6,
-      "rate": 18.18
-    },
-    {
-      "id": "0197-00",
-      "name": "블래키",
-      "count": 6,
-      "rate": 18.18
-    },
-    {
-      "id": "1000-00",
-      "name": "타부자고",
-      "count": 5,
-      "rate": 15.15
-    },
-    {
-      "id": "0448-00",
-      "name": "루카리오",
-      "count": 5,
-      "rate": 15.15
+      "count": 29,
+      "rate": 24.17
     },
     {
       "id": "0768-00",
       "name": "갑주무사",
-      "count": 5,
-      "rate": 15.15
+      "count": 28,
+      "rate": 23.33
     },
     {
-      "id": "0748-00",
-      "name": "더시마사리",
-      "count": 5,
-      "rate": 15.15
+      "id": "0778-00",
+      "name": "따라큐",
+      "count": 27,
+      "rate": 22.5
     },
     {
-      "id": "0952-00",
-      "name": "스코빌런",
-      "count": 5,
-      "rate": 15.15
+      "id": "0902-00",
+      "name": "대쓰여너",
+      "count": 24,
+      "rate": 20.0
     },
     {
-      "id": "0908-00",
-      "name": "마스카나",
-      "count": 4,
-      "rate": 12.12
+      "id": "0450-00",
+      "name": "하마돈",
+      "count": 24,
+      "rate": 20.0
     },
     {
-      "id": "0998-00",
-      "name": "드닐레이브",
-      "count": 4,
-      "rate": 12.12
+      "id": "0448-00",
+      "name": "루카리오",
+      "count": 22,
+      "rate": 18.33
     },
     {
-      "id": "0376-00",
-      "name": "메타그로스",
-      "count": 4,
-      "rate": 12.12
+      "id": "0149-00",
+      "name": "망나뇽",
+      "count": 21,
+      "rate": 17.5
     },
     {
-      "id": "0812-00",
-      "name": "고릴타",
-      "count": 3,
-      "rate": 9.09
+      "id": "0670-05",
+      "name": "플라엣테",
+      "count": 19,
+      "rate": 15.83
     },
     {
-      "id": "0815-00",
-      "name": "에이스번",
-      "count": 3,
-      "rate": 9.09
+      "id": "0006-00",
+      "name": "리자몽",
+      "count": 17,
+      "rate": 14.17
+    },
+    {
+      "id": "1000-00",
+      "name": "타부자고",
+      "count": 17,
+      "rate": 14.17
+    },
+    {
+      "id": "0373-00",
+      "name": "보만다",
+      "count": 17,
+      "rate": 14.17
+    },
+    {
+      "id": "0823-00",
+      "name": "아머까오",
+      "count": 16,
+      "rate": 13.33
     },
     {
       "id": "0094-00",
       "name": "팬텀",
-      "count": 3,
-      "rate": 9.09
+      "count": 16,
+      "rate": 13.33
+    },
+    {
+      "id": "0376-00",
+      "name": "메타그로스",
+      "count": 16,
+      "rate": 13.33
+    },
+    {
+      "id": "0197-00",
+      "name": "블래키",
+      "count": 16,
+      "rate": 13.33
+    },
+    {
+      "id": "0998-00",
+      "name": "드닐레이브",
+      "count": 15,
+      "rate": 12.5
+    },
+    {
+      "id": "0970-00",
+      "name": "킬라플로르",
+      "count": 14,
+      "rate": 11.67
+    },
+    {
+      "id": "0952-00",
+      "name": "스코빌런",
+      "count": 12,
+      "rate": 10.0
+    },
+    {
+      "id": "0908-00",
+      "name": "마스카나",
+      "count": 12,
+      "rate": 10.0
     },
     {
       "id": "0876-00",
       "name": "에써르",
-      "count": 3,
-      "rate": 9.09
+      "count": 11,
+      "rate": 9.17
     },
     {
-      "id": "0911-00",
-      "name": "라우드본",
-      "count": 3,
-      "rate": 9.09
-    },
-    {
-      "id": "0036-00",
-      "name": "픽시",
-      "count": 3,
-      "rate": 9.09
-    },
-    {
-      "id": "0026-00",
-      "name": "라이츄",
-      "count": 3,
-      "rate": 9.09
-    },
-    {
-      "id": "0132-00",
-      "name": "메타몽",
-      "count": 3,
-      "rate": 9.09
-    },
-    {
-      "id": "0130-00",
-      "name": "갸라도스",
-      "count": 3,
-      "rate": 9.09
-    },
-    {
-      "id": "0655-00",
-      "name": "마폭시",
-      "count": 3,
-      "rate": 9.09
+      "id": "0812-00",
+      "name": "고릴타",
+      "count": 11,
+      "rate": 9.17
     },
     {
       "id": "0658-00",
       "name": "개굴닌자",
+      "count": 10,
+      "rate": 8.33
+    },
+    {
+      "id": "0130-00",
+      "name": "갸라도스",
+      "count": 9,
+      "rate": 7.5
+    },
+    {
+      "id": "0036-00",
+      "name": "픽시",
+      "count": 9,
+      "rate": 7.5
+    },
+    {
+      "id": "0748-00",
+      "name": "더시마사리",
+      "count": 9,
+      "rate": 7.5
+    },
+    {
+      "id": "0143-00",
+      "name": "잠만보",
+      "count": 7,
+      "rate": 5.83
+    },
+    {
+      "id": "0248-00",
+      "name": "마기라스",
+      "count": 7,
+      "rate": 5.83
+    },
+    {
+      "id": "0655-00",
+      "name": "마폭시",
+      "count": 7,
+      "rate": 5.83
+    },
+    {
+      "id": "0479-01",
+      "name": "로토무",
+      "count": 7,
+      "rate": 5.83
+    },
+    {
+      "id": "0199-01",
+      "name": "야도킹",
+      "count": 6,
+      "rate": 5.0
+    },
+    {
+      "id": "0503-01",
+      "name": "대검귀",
+      "count": 6,
+      "rate": 5.0
+    },
+    {
+      "id": "0637-00",
+      "name": "불카모스",
+      "count": 6,
+      "rate": 5.0
+    },
+    {
+      "id": "0132-00",
+      "name": "메타몽",
+      "count": 5,
+      "rate": 4.17
+    },
+    {
+      "id": "0939-00",
+      "name": "찌리배리",
+      "count": 5,
+      "rate": 4.17
+    },
+    {
+      "id": "0479-02",
+      "name": "로토무",
+      "count": 5,
+      "rate": 4.17
+    },
+    {
+      "id": "0121-00",
+      "name": "아쿠스타",
+      "count": 5,
+      "rate": 4.17
+    },
+    {
+      "id": "0815-00",
+      "name": "에이스번",
+      "count": 5,
+      "rate": 4.17
+    },
+    {
+      "id": "0937-00",
+      "name": "파라블레이즈",
+      "count": 5,
+      "rate": 4.17
+    },
+    {
+      "id": "0681-00",
+      "name": "킬가르도",
+      "count": 5,
+      "rate": 4.17
+    },
+    {
+      "id": "0983-00",
+      "name": "대도각참",
+      "count": 5,
+      "rate": 4.17
+    },
+    {
+      "id": "0026-00",
+      "name": "라이츄",
+      "count": 5,
+      "rate": 4.17
+    },
+    {
+      "id": "0212-00",
+      "name": "핫삼",
+      "count": 5,
+      "rate": 4.17
+    },
+    {
+      "id": "0154-00",
+      "name": "메가니움",
+      "count": 4,
+      "rate": 3.33
+    },
+    {
+      "id": "0635-00",
+      "name": "삼삼드래",
+      "count": 4,
+      "rate": 3.33
+    },
+    {
+      "id": "0911-00",
+      "name": "라우드본",
+      "count": 4,
+      "rate": 3.33
+    },
+    {
+      "id": "0257-00",
+      "name": "번치코",
+      "count": 4,
+      "rate": 3.33
+    },
+    {
+      "id": "0009-00",
+      "name": "거북왕",
+      "count": 4,
+      "rate": 3.33
+    },
+    {
+      "id": "0473-00",
+      "name": "맘모꾸리",
       "count": 3,
-      "rate": 9.09
+      "rate": 2.5
+    },
+    {
+      "id": "0398-00",
+      "name": "찌르호크",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0115-00",
+      "name": "캥카",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0003-00",
+      "name": "이상해꽃",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0903-00",
+      "name": "포푸니크",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0700-00",
+      "name": "님피아",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0706-01",
+      "name": "미끄래곤",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0395-00",
+      "name": "엠페르트",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0956-00",
+      "name": "클레스퍼트라",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0227-00",
+      "name": "무장조",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0571-01",
+      "name": "조로아크",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0428-00",
+      "name": "이어롭",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0887-00",
+      "name": "드래펄트",
+      "count": 3,
+      "rate": 2.5
+    },
+    {
+      "id": "0279-00",
+      "name": "패리퍼",
+      "count": 3,
+      "rate": 2.5
     },
     {
       "id": "0071-00",
       "name": "우츠보트",
       "count": 3,
-      "rate": 9.09
+      "rate": 2.5
     },
     {
-      "id": "0199-01",
-      "name": "야도킹",
+      "id": "0038-01",
+      "name": "나인테일",
       "count": 2,
-      "rate": 6.06
+      "rate": 1.67
     },
     {
-      "id": "0248-00",
-      "name": "마기라스",
+      "id": "0584-00",
+      "name": "배바닐라",
       "count": 2,
-      "rate": 6.06
+      "rate": 1.67
     },
     {
-      "id": "0939-00",
-      "name": "찌리배리",
+      "id": "0530-00",
+      "name": "몰드류",
       "count": 2,
-      "rate": 6.06
+      "rate": 1.67
     },
     {
-      "id": "0143-00",
-      "name": "잠만보",
+      "id": "0858-00",
+      "name": "브리무음",
       "count": 2,
-      "rate": 6.06
+      "rate": 1.67
     },
     {
-      "id": "0373-00",
-      "name": "보만다",
+      "id": "0547-00",
+      "name": "엘풍",
       "count": 2,
-      "rate": 6.06
+      "rate": 1.67
     },
     {
-      "id": "0479-02",
-      "name": "로토무",
+      "id": "0303-00",
+      "name": "입치트",
       "count": 2,
-      "rate": 6.06
+      "rate": 1.67
     },
     {
-      "id": "0212-00",
-      "name": "핫삼",
+      "id": "0855-00",
+      "name": "포트데스",
       "count": 2,
-      "rate": 6.06
+      "rate": 1.67
     },
     {
       "id": "0923-00",
       "name": "빠르모트",
       "count": 2,
-      "rate": 6.06
+      "rate": 1.67
     },
     {
-      "id": "0983-00",
-      "name": "대도각참",
+      "id": "0691-00",
+      "name": "드래캄",
       "count": 2,
-      "rate": 6.06
+      "rate": 1.67
     },
     {
-      "id": "0970-00",
-      "name": "킬라플로르",
-      "count": 1,
-      "rate": 3.03
+      "id": "0861-00",
+      "name": "오롱털",
+      "count": 2,
+      "rate": 1.67
     },
     {
-      "id": "0530-00",
-      "name": "몰드류",
-      "count": 1,
-      "rate": 3.03
+      "id": "0260-00",
+      "name": "대짱이",
+      "count": 2,
+      "rate": 1.67
     },
     {
-      "id": "0154-00",
-      "name": "메가니움",
+      "id": "0359-00",
+      "name": "앱솔",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
-      "id": "0003-00",
-      "name": "이상해꽃",
+      "id": "0350-00",
+      "name": "밀로틱",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
-      "id": "0858-00",
-      "name": "브리무음",
+      "id": "0553-00",
+      "name": "악비아르",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
-      "id": "0257-00",
-      "name": "번치코",
+      "id": "0497-00",
+      "name": "샤로다",
       "count": 1,
-      "rate": 3.03
-    },
-    {
-      "id": "0584-00",
-      "name": "배바닐라",
-      "count": 1,
-      "rate": 3.03
-    },
-    {
-      "id": "0473-00",
-      "name": "맘모꾸리",
-      "count": 1,
-      "rate": 3.03
-    },
-    {
-      "id": "0303-00",
-      "name": "입치트",
-      "count": 1,
-      "rate": 3.03
-    },
-    {
-      "id": "0009-00",
-      "name": "거북왕",
-      "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
       "id": "0758-00",
       "name": "염뉴트",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
-      "id": "0571-01",
-      "name": "조로아크",
+      "id": "0959-00",
+      "name": "두드리짱",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
-      "id": "0681-00",
-      "name": "킬가르도",
+      "id": "0707-00",
+      "name": "클레피",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
-      "id": "0398-00",
-      "name": "찌르호크",
+      "id": "0470-00",
+      "name": "리피아",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
-      "id": "0691-00",
-      "name": "드래캄",
+      "id": "0038-00",
+      "name": "나인테일",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
-      "id": "0937-00",
-      "name": "파라블레이즈",
+      "id": "0080-00",
+      "name": "야도란",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
-      "id": "0395-00",
-      "name": "엠페르트",
+      "id": "0475-00",
+      "name": "엘레이드",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
-      "id": "0428-00",
-      "name": "이어롭",
+      "id": "0930-00",
+      "name": "올리르바",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
     },
     {
-      "id": "0479-01",
-      "name": "로토무",
+      "id": "0472-00",
+      "name": "글라이온",
       "count": 1,
-      "rate": 3.03
+      "rate": 0.83
+    },
+    {
+      "id": "0666-18",
+      "name": "비비용",
+      "count": 1,
+      "rate": 0.83
+    },
+    {
+      "id": "0302-00",
+      "name": "깜까미",
+      "count": 1,
+      "rate": 0.83
+    },
+    {
+      "id": "0979-00",
+      "name": "저승갓숭",
+      "count": 1,
+      "rate": 0.83
     }
   ],
   "pokemon": [
@@ -366,29 +558,29 @@
       "name": "한카리아스",
       "top_items": [
         {
-          "value": "구애스카프",
-          "count": 7,
-          "rate": 38.89
-        },
-        {
           "value": "자뭉열매",
-          "count": 3,
-          "rate": 16.67
+          "count": 15,
+          "rate": 24.59
         },
         {
-          "value": "기합의띠",
-          "count": 2,
-          "rate": 11.11
+          "value": "구애스카프",
+          "count": 14,
+          "rate": 22.95
+        },
+        {
+          "value": "ガブリアスナイトＺ",
+          "count": 9,
+          "rate": 14.75
         },
         {
           "value": "하반열매",
-          "count": 2,
-          "rate": 11.11
+          "count": 7,
+          "rate": 11.48
         },
         {
-          "value": "한카리아스나이트",
-          "count": 1,
-          "rate": 5.56
+          "value": "기합의띠",
+          "count": 5,
+          "rate": 8.2
         }
       ],
       "top_terastals": []
@@ -399,104 +591,28 @@
       "top_items": [
         {
           "value": "자뭉열매",
-          "count": 5,
-          "rate": 50.0
-        },
-        {
-          "value": "풍선",
-          "count": 2,
-          "rate": 20.0
-        },
-        {
-          "value": "리샘열매",
-          "count": 1,
-          "rate": 10.0
-        },
-        {
-          "value": "신비의물방울",
-          "count": 1,
-          "rate": 10.0
+          "count": 20,
+          "rate": 51.28
         },
         {
           "value": "먹다남은음식",
-          "count": 1,
-          "rate": 10.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0778-00",
-      "name": "따라큐",
-      "top_items": [
-        {
-          "value": "생명의구슬",
           "count": 5,
-          "rate": 62.5
+          "rate": 12.82
         },
         {
-          "value": "자뭉열매",
-          "count": 1,
-          "rate": 12.5
-        },
-        {
-          "value": "ようせいのハネ",
-          "count": 1,
-          "rate": 12.5
-        },
-        {
-          "value": "저주의부적",
-          "count": 1,
-          "rate": 12.5
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0006-00",
-      "name": "리자몽",
-      "top_items": [
-        {
-          "value": "리자몽나이트X",
-          "count": 5,
-          "rate": 62.5
-        },
-        {
-          "value": "리자몽나이트Y",
-          "count": 3,
-          "rate": 37.5
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0902-00",
-      "name": "대쓰여너",
-      "top_items": [
-        {
-          "value": "구애스카프",
-          "count": 2,
-          "rate": 28.57
-        },
-        {
-          "value": "저주의부적",
-          "count": 2,
-          "rate": 28.57
-        },
-        {
-          "value": "생명의구슬",
-          "count": 1,
-          "rate": 14.29
-        },
-        {
-          "value": "리샘열매",
-          "count": 1,
-          "rate": 14.29
+          "value": "유루열매",
+          "count": 4,
+          "rate": 10.26
         },
         {
           "value": "기합의띠",
-          "count": 1,
-          "rate": 14.29
+          "count": 4,
+          "rate": 10.26
+        },
+        {
+          "value": "풍선",
+          "count": 3,
+          "rate": 7.69
         }
       ],
       "top_terastals": []
@@ -506,143 +622,29 @@
       "name": "브리두라스",
       "top_items": [
         {
+          "value": "자뭉열매",
+          "count": 8,
+          "rate": 27.59
+        },
+        {
           "value": "풍선",
-          "count": 2,
-          "rate": 28.57
+          "count": 5,
+          "rate": 17.24
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 4,
+          "rate": 13.79
         },
         {
           "value": "구애스카프",
-          "count": 1,
-          "rate": 14.29
-        },
-        {
-          "value": "자뭉열매",
-          "count": 1,
-          "rate": 14.29
+          "count": 3,
+          "rate": 10.34
         },
         {
           "value": "하양허브",
-          "count": 1,
-          "rate": 14.29
-        },
-        {
-          "value": "광각렌즈",
-          "count": 1,
-          "rate": 14.29
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0149-00",
-      "name": "망나뇽",
-      "top_items": [
-        {
-          "value": "망나뇽나이트",
-          "count": 5,
-          "rate": 83.33
-        },
-        {
-          "value": "달인의띠",
-          "count": 1,
-          "rate": 16.67
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0450-00",
-      "name": "하마돈",
-      "top_items": [
-        {
-          "value": "자뭉열매",
-          "count": 6,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0823-00",
-      "name": "아머까오",
-      "top_items": [
-        {
-          "value": "울퉁불퉁멧",
-          "count": 6,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0670-05",
-      "name": "플라엣테",
-      "top_items": [
-        {
-          "value": "플라엣테나이트",
-          "count": 6,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0197-00",
-      "name": "블래키",
-      "top_items": [
-        {
-          "value": "먹다남은음식",
-          "count": 4,
-          "rate": 66.67
-        },
-        {
-          "value": "검은안경",
-          "count": 1,
-          "rate": 16.67
-        },
-        {
-          "value": "파야열매",
-          "count": 1,
-          "rate": 16.67
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "1000-00",
-      "name": "타부자고",
-      "top_items": [
-        {
-          "value": "풍선",
           "count": 3,
-          "rate": 60.0
-        },
-        {
-          "value": "먹다남은음식",
-          "count": 1,
-          "rate": 20.0
-        },
-        {
-          "value": "슈캐열매",
-          "count": 1,
-          "rate": 20.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0448-00",
-      "name": "루카리오",
-      "top_items": [
-        {
-          "value": "ルカリオナイトＺ",
-          "count": 4,
-          "rate": 80.0
-        },
-        {
-          "value": "루카리오나이트",
-          "count": 1,
-          "rate": 20.0
+          "rate": 10.34
         }
       ],
       "top_terastals": []
@@ -653,8 +655,512 @@
       "top_items": [
         {
           "value": "갑주무사나이트",
-          "count": 5,
+          "count": 28,
           "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0778-00",
+      "name": "따라큐",
+      "top_items": [
+        {
+          "value": "생명의구슬",
+          "count": 18,
+          "rate": 66.67
+        },
+        {
+          "value": "초점렌즈",
+          "count": 2,
+          "rate": 7.41
+        },
+        {
+          "value": "ようせいのハネ",
+          "count": 2,
+          "rate": 7.41
+        },
+        {
+          "value": "울퉁불퉁멧",
+          "count": 2,
+          "rate": 7.41
+        },
+        {
+          "value": "자뭉열매",
+          "count": 1,
+          "rate": 3.7
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0902-00",
+      "name": "대쓰여너",
+      "top_items": [
+        {
+          "value": "저주의부적",
+          "count": 8,
+          "rate": 33.33
+        },
+        {
+          "value": "구애스카프",
+          "count": 5,
+          "rate": 20.83
+        },
+        {
+          "value": "기합의띠",
+          "count": 5,
+          "rate": 20.83
+        },
+        {
+          "value": "신비의물방울",
+          "count": 4,
+          "rate": 16.67
+        },
+        {
+          "value": "생명의구슬",
+          "count": 1,
+          "rate": 4.17
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0450-00",
+      "name": "하마돈",
+      "top_items": [
+        {
+          "value": "자뭉열매",
+          "count": 18,
+          "rate": 75.0
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 3,
+          "rate": 12.5
+        },
+        {
+          "value": "울퉁불퉁멧",
+          "count": 3,
+          "rate": 12.5
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0448-00",
+      "name": "루카리오",
+      "top_items": [
+        {
+          "value": "ルカリオナイトＺ",
+          "count": 19,
+          "rate": 86.36
+        },
+        {
+          "value": "루카리오나이트",
+          "count": 3,
+          "rate": 13.64
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0149-00",
+      "name": "망나뇽",
+      "top_items": [
+        {
+          "value": "망나뇽나이트",
+          "count": 16,
+          "rate": 76.19
+        },
+        {
+          "value": "달인의띠",
+          "count": 2,
+          "rate": 9.52
+        },
+        {
+          "value": "울퉁불퉁멧",
+          "count": 2,
+          "rate": 9.52
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 1,
+          "rate": 4.76
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0670-05",
+      "name": "플라엣테",
+      "top_items": [
+        {
+          "value": "플라엣테나이트",
+          "count": 18,
+          "rate": 94.74
+        },
+        {
+          "value": "구애스카프",
+          "count": 1,
+          "rate": 5.26
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0006-00",
+      "name": "리자몽",
+      "top_items": [
+        {
+          "value": "리자몽나이트X",
+          "count": 9,
+          "rate": 52.94
+        },
+        {
+          "value": "리자몽나이트Y",
+          "count": 8,
+          "rate": 47.06
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "1000-00",
+      "name": "타부자고",
+      "top_items": [
+        {
+          "value": "풍선",
+          "count": 5,
+          "rate": 29.41
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 4,
+          "rate": 23.53
+        },
+        {
+          "value": "구애스카프",
+          "count": 3,
+          "rate": 17.65
+        },
+        {
+          "value": "슈캐열매",
+          "count": 2,
+          "rate": 11.76
+        },
+        {
+          "value": "울퉁불퉁멧",
+          "count": 1,
+          "rate": 5.88
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0373-00",
+      "name": "보만다",
+      "top_items": [
+        {
+          "value": "보만다나이트",
+          "count": 16,
+          "rate": 94.12
+        },
+        {
+          "value": "구애스카프",
+          "count": 1,
+          "rate": 5.88
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0823-00",
+      "name": "아머까오",
+      "top_items": [
+        {
+          "value": "울퉁불퉁멧",
+          "count": 12,
+          "rate": 75.0
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 3,
+          "rate": 18.75
+        },
+        {
+          "value": "자뭉열매",
+          "count": 1,
+          "rate": 6.25
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0094-00",
+      "name": "팬텀",
+      "top_items": [
+        {
+          "value": "팬텀나이트",
+          "count": 13,
+          "rate": 81.25
+        },
+        {
+          "value": "기합의띠",
+          "count": 3,
+          "rate": 18.75
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0376-00",
+      "name": "메타그로스",
+      "top_items": [
+        {
+          "value": "메타그로스나이트",
+          "count": 16,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0197-00",
+      "name": "블래키",
+      "top_items": [
+        {
+          "value": "먹다남은음식",
+          "count": 13,
+          "rate": 81.25
+        },
+        {
+          "value": "로플열매",
+          "count": 1,
+          "rate": 6.25
+        },
+        {
+          "value": "검은안경",
+          "count": 1,
+          "rate": 6.25
+        },
+        {
+          "value": "파야열매",
+          "count": 1,
+          "rate": 6.25
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0998-00",
+      "name": "드닐레이브",
+      "top_items": [
+        {
+          "value": "드닐레이브나이트",
+          "count": 8,
+          "rate": 53.33
+        },
+        {
+          "value": "기합의띠",
+          "count": 3,
+          "rate": 20.0
+        },
+        {
+          "value": "생명의구슬",
+          "count": 2,
+          "rate": 13.33
+        },
+        {
+          "value": "리샘열매",
+          "count": 2,
+          "rate": 13.33
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0970-00",
+      "name": "킬라플로르",
+      "top_items": [
+        {
+          "value": "기합의띠",
+          "count": 7,
+          "rate": 50.0
+        },
+        {
+          "value": "킬라플로르나이트",
+          "count": 5,
+          "rate": 35.71
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 1,
+          "rate": 7.14
+        },
+        {
+          "value": "구애스카프",
+          "count": 1,
+          "rate": 7.14
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0952-00",
+      "name": "스코빌런",
+      "top_items": [
+        {
+          "value": "スコヴィラナイト",
+          "count": 7,
+          "rate": 58.33
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 5,
+          "rate": 41.67
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0908-00",
+      "name": "마스카나",
+      "top_items": [
+        {
+          "value": "생명의구슬",
+          "count": 5,
+          "rate": 41.67
+        },
+        {
+          "value": "기합의띠",
+          "count": 4,
+          "rate": 33.33
+        },
+        {
+          "value": "구애스카프",
+          "count": 2,
+          "rate": 16.67
+        },
+        {
+          "value": "하양허브",
+          "count": 1,
+          "rate": 8.33
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0876-00",
+      "name": "에써르",
+      "top_items": [
+        {
+          "value": "구애스카프",
+          "count": 6,
+          "rate": 54.55
+        },
+        {
+          "value": "기합의띠",
+          "count": 4,
+          "rate": 36.36
+        },
+        {
+          "value": "그라운드코트",
+          "count": 1,
+          "rate": 9.09
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0812-00",
+      "name": "고릴타",
+      "top_items": [
+        {
+          "value": "구애스카프",
+          "count": 3,
+          "rate": 27.27
+        },
+        {
+          "value": "생명의구슬",
+          "count": 3,
+          "rate": 27.27
+        },
+        {
+          "value": "기적의씨",
+          "count": 3,
+          "rate": 27.27
+        },
+        {
+          "value": "기합의띠",
+          "count": 1,
+          "rate": 9.09
+        },
+        {
+          "value": "리샘열매",
+          "count": 1,
+          "rate": 9.09
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0658-00",
+      "name": "개굴닌자",
+      "top_items": [
+        {
+          "value": "개굴닌자나이트",
+          "count": 5,
+          "rate": 50.0
+        },
+        {
+          "value": "기합의띠",
+          "count": 4,
+          "rate": 40.0
+        },
+        {
+          "value": "생명의구슬",
+          "count": 1,
+          "rate": 10.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0130-00",
+      "name": "갸라도스",
+      "top_items": [
+        {
+          "value": "갸라도스나이트",
+          "count": 7,
+          "rate": 77.78
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 1,
+          "rate": 11.11
+        },
+        {
+          "value": "자뭉열매",
+          "count": 1,
+          "rate": 11.11
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0036-00",
+      "name": "픽시",
+      "top_items": [
+        {
+          "value": "픽시나이트",
+          "count": 5,
+          "rate": 55.56
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 4,
+          "rate": 44.44
         }
       ],
       "top_terastals": []
@@ -665,6 +1171,204 @@
       "top_items": [
         {
           "value": "먹다남은음식",
+          "count": 3,
+          "rate": 33.33
+        },
+        {
+          "value": "자뭉열매",
+          "count": 2,
+          "rate": 22.22
+        },
+        {
+          "value": "울퉁불퉁멧",
+          "count": 2,
+          "rate": 22.22
+        },
+        {
+          "value": "슈캐열매",
+          "count": 1,
+          "rate": 11.11
+        },
+        {
+          "value": "아름다운허물",
+          "count": 1,
+          "rate": 11.11
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0143-00",
+      "name": "잠만보",
+      "top_items": [
+        {
+          "value": "먹다남은음식",
+          "count": 5,
+          "rate": 71.43
+        },
+        {
+          "value": "로플열매",
+          "count": 2,
+          "rate": 28.57
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0248-00",
+      "name": "마기라스",
+      "top_items": [
+        {
+          "value": "마기라스나이트",
+          "count": 3,
+          "rate": 42.86
+        },
+        {
+          "value": "보송보송바위",
+          "count": 3,
+          "rate": 42.86
+        },
+        {
+          "value": "유루열매",
+          "count": 1,
+          "rate": 14.29
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0655-00",
+      "name": "마폭시",
+      "top_items": [
+        {
+          "value": "마폭시나이트",
+          "count": 7,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0479-01",
+      "name": "로토무",
+      "top_items": [
+        {
+          "value": "먹다남은음식",
+          "count": 3,
+          "rate": 42.86
+        },
+        {
+          "value": "울퉁불퉁멧",
+          "count": 2,
+          "rate": 28.57
+        },
+        {
+          "value": "유루열매",
+          "count": 2,
+          "rate": 28.57
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0199-01",
+      "name": "야도킹",
+      "top_items": [
+        {
+          "value": "슈캐열매",
+          "count": 2,
+          "rate": 33.33
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 2,
+          "rate": 33.33
+        },
+        {
+          "value": "풍선",
+          "count": 1,
+          "rate": 16.67
+        },
+        {
+          "value": "달인의띠",
+          "count": 1,
+          "rate": 16.67
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0503-01",
+      "name": "대검귀",
+      "top_items": [
+        {
+          "value": "리샘열매",
+          "count": 3,
+          "rate": 50.0
+        },
+        {
+          "value": "검은안경",
+          "count": 2,
+          "rate": 33.33
+        },
+        {
+          "value": "기합의띠",
+          "count": 1,
+          "rate": 16.67
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0637-00",
+      "name": "불카모스",
+      "top_items": [
+        {
+          "value": "자뭉열매",
+          "count": 3,
+          "rate": 50.0
+        },
+        {
+          "value": "구애스카프",
+          "count": 2,
+          "rate": 33.33
+        },
+        {
+          "value": "리샘열매",
+          "count": 1,
+          "rate": 16.67
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0132-00",
+      "name": "메타몽",
+      "top_items": [
+        {
+          "value": "구애스카프",
+          "count": 2,
+          "rate": 40.0
+        },
+        {
+          "value": "레드카드",
+          "count": 2,
+          "rate": 40.0
+        },
+        {
+          "value": "기합의띠",
+          "count": 1,
+          "rate": 20.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0939-00",
+      "name": "찌리배리",
+      "top_items": [
+        {
+          "value": "슈캐열매",
           "count": 2,
           "rate": 40.0
         },
@@ -679,23 +1383,6 @@
           "rate": 20.0
         },
         {
-          "value": "아름다운허물",
-          "count": 1,
-          "rate": 20.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0952-00",
-      "name": "스코빌런",
-      "top_items": [
-        {
-          "value": "スコヴィラナイト",
-          "count": 4,
-          "rate": 80.0
-        },
-        {
           "value": "먹다남은음식",
           "count": 1,
           "rate": 20.0
@@ -704,74 +1391,35 @@
       "top_terastals": []
     },
     {
-      "id": "0908-00",
-      "name": "마스카나",
+      "id": "0479-02",
+      "name": "로토무",
       "top_items": [
+        {
+          "value": "먹다남은음식",
+          "count": 3,
+          "rate": 60.0
+        },
         {
           "value": "구애스카프",
-          "count": 2,
-          "rate": 50.0
+          "count": 1,
+          "rate": 20.0
         },
         {
-          "value": "생명의구슬",
+          "value": "유루열매",
           "count": 1,
-          "rate": 25.0
-        },
-        {
-          "value": "기합의띠",
-          "count": 1,
-          "rate": 25.0
+          "rate": 20.0
         }
       ],
       "top_terastals": []
     },
     {
-      "id": "0998-00",
-      "name": "드닐레이브",
+      "id": "0121-00",
+      "name": "아쿠스타",
       "top_items": [
         {
-          "value": "드닐레이브나이트",
-          "count": 2,
-          "rate": 50.0
-        },
-        {
-          "value": "리샘열매",
-          "count": 1,
-          "rate": 25.0
-        },
-        {
-          "value": "기합의띠",
-          "count": 1,
-          "rate": 25.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0376-00",
-      "name": "메타그로스",
-      "top_items": [
-        {
-          "value": "메타그로스나이트",
-          "count": 4,
+          "value": "아쿠스타나이트",
+          "count": 5,
           "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0812-00",
-      "name": "고릴타",
-      "top_items": [
-        {
-          "value": "구애스카프",
-          "count": 2,
-          "rate": 66.67
-        },
-        {
-          "value": "기적의씨",
-          "count": 1,
-          "rate": 33.33
         }
       ],
       "top_terastals": []
@@ -781,77 +1429,95 @@
       "name": "에이스번",
       "top_items": [
         {
+          "value": "기합의띠",
+          "count": 2,
+          "rate": 40.0
+        },
+        {
           "value": "구애스카프",
           "count": 2,
-          "rate": 66.67
+          "rate": 40.0
+        },
+        {
+          "value": "광각렌즈",
+          "count": 1,
+          "rate": 20.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0937-00",
+      "name": "파라블레이즈",
+      "top_items": [
+        {
+          "value": "슈캐열매",
+          "count": 2,
+          "rate": 40.0
+        },
+        {
+          "value": "생명의구슬",
+          "count": 2,
+          "rate": 40.0
         },
         {
           "value": "기합의띠",
           "count": 1,
-          "rate": 33.33
+          "rate": 20.0
         }
       ],
       "top_terastals": []
     },
     {
-      "id": "0094-00",
-      "name": "팬텀",
+      "id": "0681-00",
+      "name": "킬가르도",
       "top_items": [
         {
-          "value": "팬텀나이트",
+          "value": "저주의부적",
           "count": 2,
-          "rate": 66.67
+          "rate": 40.0
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 1,
+          "rate": 20.0
+        },
+        {
+          "value": "생명의구슬",
+          "count": 1,
+          "rate": 20.0
         },
         {
           "value": "기합의띠",
           "count": 1,
-          "rate": 33.33
+          "rate": 20.0
         }
       ],
       "top_terastals": []
     },
     {
-      "id": "0876-00",
-      "name": "에써르",
+      "id": "0983-00",
+      "name": "대도각참",
       "top_items": [
         {
-          "value": "구애스카프",
-          "count": 3,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0911-00",
-      "name": "라우드본",
-      "top_items": [
-        {
-          "value": "수불열매",
-          "count": 1,
-          "rate": 33.33
+          "value": "리샘열매",
+          "count": 2,
+          "rate": 40.0
         },
         {
-          "value": "풍선",
+          "value": "유루열매",
           "count": 1,
-          "rate": 33.33
+          "rate": 20.0
         },
         {
           "value": "먹다남은음식",
           "count": 1,
-          "rate": 33.33
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0036-00",
-      "name": "픽시",
-      "top_items": [
+          "rate": 20.0
+        },
         {
-          "value": "먹다남은음식",
-          "count": 3,
-          "rate": 100.0
+          "value": "검은안경",
+          "count": 1,
+          "rate": 20.0
         }
       ],
       "top_terastals": []
@@ -862,6 +1528,120 @@
       "top_items": [
         {
           "value": "ライチュウナイトＹ",
+          "count": 5,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0212-00",
+      "name": "핫삼",
+      "top_items": [
+        {
+          "value": "울퉁불퉁멧",
+          "count": 3,
+          "rate": 60.0
+        },
+        {
+          "value": "핫삼나이트",
+          "count": 2,
+          "rate": 40.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0154-00",
+      "name": "메가니움",
+      "top_items": [
+        {
+          "value": "메가니움나이트",
+          "count": 4,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0635-00",
+      "name": "삼삼드래",
+      "top_items": [
+        {
+          "value": "구애스카프",
+          "count": 3,
+          "rate": 75.0
+        },
+        {
+          "value": "자뭉열매",
+          "count": 1,
+          "rate": 25.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0911-00",
+      "name": "라우드본",
+      "top_items": [
+        {
+          "value": "먹다남은음식",
+          "count": 2,
+          "rate": 50.0
+        },
+        {
+          "value": "수불열매",
+          "count": 1,
+          "rate": 25.0
+        },
+        {
+          "value": "풍선",
+          "count": 1,
+          "rate": 25.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0257-00",
+      "name": "번치코",
+      "top_items": [
+        {
+          "value": "번치코나이트",
+          "count": 2,
+          "rate": 50.0
+        },
+        {
+          "value": "생명의구슬",
+          "count": 1,
+          "rate": 25.0
+        },
+        {
+          "value": "자뭉열매",
+          "count": 1,
+          "rate": 25.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0009-00",
+      "name": "거북왕",
+      "top_items": [
+        {
+          "value": "거북왕나이트",
+          "count": 4,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0473-00",
+      "name": "맘모꾸리",
+      "top_items": [
+        {
+          "value": "기합의띠",
           "count": 3,
           "rate": 100.0
         }
@@ -869,16 +1649,57 @@
       "top_terastals": []
     },
     {
-      "id": "0132-00",
-      "name": "메타몽",
+      "id": "0398-00",
+      "name": "찌르호크",
       "top_items": [
         {
-          "value": "구애스카프",
-          "count": 2,
-          "rate": 66.67
+          "value": "찌르호크나이트",
+          "count": 3,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0115-00",
+      "name": "캥카",
+      "top_items": [
+        {
+          "value": "캥카나이트",
+          "count": 3,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0003-00",
+      "name": "이상해꽃",
+      "top_items": [
+        {
+          "value": "이상해꽃나이트",
+          "count": 3,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0903-00",
+      "name": "포푸니크",
+      "top_items": [
+        {
+          "value": "풍선",
+          "count": 1,
+          "rate": 33.33
         },
         {
-          "value": "레드카드",
+          "value": "생명의구슬",
+          "count": 1,
+          "rate": 33.33
+        },
+        {
+          "value": "자뭉열매",
           "count": 1,
           "rate": 33.33
         }
@@ -886,11 +1707,11 @@
       "top_terastals": []
     },
     {
-      "id": "0130-00",
-      "name": "갸라도스",
+      "id": "0700-00",
+      "name": "님피아",
       "top_items": [
         {
-          "value": "갸라도스나이트",
+          "value": "먹다남은음식",
           "count": 3,
           "rate": 100.0
         }
@@ -898,11 +1719,11 @@
       "top_terastals": []
     },
     {
-      "id": "0655-00",
-      "name": "마폭시",
+      "id": "0706-01",
+      "name": "미끄래곤",
       "top_items": [
         {
-          "value": "마폭시나이트",
+          "value": "슈캐열매",
           "count": 3,
           "rate": 100.0
         }
@@ -910,13 +1731,130 @@
       "top_terastals": []
     },
     {
-      "id": "0658-00",
-      "name": "개굴닌자",
+      "id": "0395-00",
+      "name": "엠페르트",
+      "top_items": [
+        {
+          "value": "먹다남은음식",
+          "count": 1,
+          "rate": 33.33
+        },
+        {
+          "value": "풍선",
+          "count": 1,
+          "rate": 33.33
+        },
+        {
+          "value": "슈캐열매",
+          "count": 1,
+          "rate": 33.33
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0956-00",
+      "name": "클레스퍼트라",
       "top_items": [
         {
           "value": "기합의띠",
+          "count": 2,
+          "rate": 66.67
+        },
+        {
+          "value": "그래스시드",
+          "count": 1,
+          "rate": 33.33
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0227-00",
+      "name": "무장조",
+      "top_items": [
+        {
+          "value": "유루열매",
+          "count": 1,
+          "rate": 33.33
+        },
+        {
+          "value": "무장조나이트",
+          "count": 1,
+          "rate": 33.33
+        },
+        {
+          "value": "울퉁불퉁멧",
+          "count": 1,
+          "rate": 33.33
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0571-01",
+      "name": "조로아크",
+      "top_items": [
+        {
+          "value": "기합의띠",
+          "count": 2,
+          "rate": 66.67
+        },
+        {
+          "value": "생명의구슬",
+          "count": 1,
+          "rate": 33.33
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0428-00",
+      "name": "이어롭",
+      "top_items": [
+        {
+          "value": "이어롭나이트",
           "count": 3,
           "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0887-00",
+      "name": "드래펄트",
+      "top_items": [
+        {
+          "value": "빛의점토",
+          "count": 1,
+          "rate": 33.33
+        },
+        {
+          "value": "생명의구슬",
+          "count": 1,
+          "rate": 33.33
+        },
+        {
+          "value": "기합의띠",
+          "count": 1,
+          "rate": 33.33
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0279-00",
+      "name": "패리퍼",
+      "top_items": [
+        {
+          "value": "축축한바위",
+          "count": 2,
+          "rate": 66.67
+        },
+        {
+          "value": "자뭉열매",
+          "count": 1,
+          "rate": 33.33
         }
       ],
       "top_terastals": []
@@ -934,79 +1872,11 @@
       "top_terastals": []
     },
     {
-      "id": "0199-01",
-      "name": "야도킹",
+      "id": "0038-01",
+      "name": "나인테일",
       "top_items": [
         {
-          "value": "슈캐열매",
-          "count": 1,
-          "rate": 50.0
-        },
-        {
-          "value": "먹다남은음식",
-          "count": 1,
-          "rate": 50.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0248-00",
-      "name": "마기라스",
-      "top_items": [
-        {
-          "value": "마기라스나이트",
-          "count": 1,
-          "rate": 50.0
-        },
-        {
-          "value": "보송보송바위",
-          "count": 1,
-          "rate": 50.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0939-00",
-      "name": "찌리배리",
-      "top_items": [
-        {
-          "value": "울퉁불퉁멧",
-          "count": 1,
-          "rate": 50.0
-        },
-        {
-          "value": "슈캐열매",
-          "count": 1,
-          "rate": 50.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0143-00",
-      "name": "잠만보",
-      "top_items": [
-        {
-          "value": "먹다남은음식",
-          "count": 1,
-          "rate": 50.0
-        },
-        {
-          "value": "로플열매",
-          "count": 1,
-          "rate": 50.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0373-00",
-      "name": "보만다",
-      "top_items": [
-        {
-          "value": "보만다나이트",
+          "value": "빛의점토",
           "count": 2,
           "rate": 100.0
         }
@@ -1014,11 +1884,11 @@
       "top_terastals": []
     },
     {
-      "id": "0479-02",
-      "name": "로토무",
+      "id": "0584-00",
+      "name": "배바닐라",
       "top_items": [
         {
-          "value": "먹다남은음식",
+          "value": "빛의점토",
           "count": 2,
           "rate": 100.0
         }
@@ -1026,13 +1896,81 @@
       "top_terastals": []
     },
     {
-      "id": "0212-00",
-      "name": "핫삼",
+      "id": "0530-00",
+      "name": "몰드류",
       "top_items": [
         {
-          "value": "핫삼나이트",
+          "value": "풍선",
+          "count": 1,
+          "rate": 50.0
+        },
+        {
+          "value": "생명의구슬",
+          "count": 1,
+          "rate": 50.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0858-00",
+      "name": "브리무음",
+      "top_items": [
+        {
+          "value": "먹다남은음식",
+          "count": 1,
+          "rate": 50.0
+        },
+        {
+          "value": "풍선",
+          "count": 1,
+          "rate": 50.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0547-00",
+      "name": "엘풍",
+      "top_items": [
+        {
+          "value": "기합의띠",
+          "count": 1,
+          "rate": 50.0
+        },
+        {
+          "value": "빛의점토",
+          "count": 1,
+          "rate": 50.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0303-00",
+      "name": "입치트",
+      "top_items": [
+        {
+          "value": "입치트나이트",
           "count": 2,
           "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0855-00",
+      "name": "포트데스",
+      "top_items": [
+        {
+          "value": "기합의띠",
+          "count": 1,
+          "rate": 50.0
+        },
+        {
+          "value": "하양허브",
+          "count": 1,
+          "rate": 50.0
         }
       ],
       "top_terastals": []
@@ -1050,100 +1988,47 @@
       "top_terastals": []
     },
     {
-      "id": "0983-00",
-      "name": "대도각참",
+      "id": "0691-00",
+      "name": "드래캄",
       "top_items": [
         {
-          "value": "리샘열매",
-          "count": 1,
-          "rate": 50.0
-        },
-        {
-          "value": "유루열매",
-          "count": 1,
-          "rate": 50.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0970-00",
-      "name": "킬라플로르",
-      "top_items": [
-        {
-          "value": "기합의띠",
-          "count": 1,
+          "value": "ドラミドナイト",
+          "count": 2,
           "rate": 100.0
         }
       ],
       "top_terastals": []
     },
     {
-      "id": "0530-00",
-      "name": "몰드류",
-      "top_items": [
-        {
-          "value": "풍선",
-          "count": 1,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0154-00",
-      "name": "메가니움",
-      "top_items": [
-        {
-          "value": "메가니움나이트",
-          "count": 1,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0003-00",
-      "name": "이상해꽃",
-      "top_items": [
-        {
-          "value": "이상해꽃나이트",
-          "count": 1,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0858-00",
-      "name": "브리무음",
-      "top_items": [
-        {
-          "value": "풍선",
-          "count": 1,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0257-00",
-      "name": "번치코",
-      "top_items": [
-        {
-          "value": "번치코나이트",
-          "count": 1,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0584-00",
-      "name": "배바닐라",
+      "id": "0861-00",
+      "name": "오롱털",
       "top_items": [
         {
           "value": "빛의점토",
+          "count": 2,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0260-00",
+      "name": "대짱이",
+      "top_items": [
+        {
+          "value": "대짱이나이트",
+          "count": 2,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0359-00",
+      "name": "앱솔",
+      "top_items": [
+        {
+          "value": "アブソルナイトＺ",
           "count": 1,
           "rate": 100.0
         }
@@ -1151,8 +2036,20 @@
       "top_terastals": []
     },
     {
-      "id": "0473-00",
-      "name": "맘모꾸리",
+      "id": "0350-00",
+      "name": "밀로틱",
+      "top_items": [
+        {
+          "value": "먹다남은음식",
+          "count": 1,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0553-00",
+      "name": "악비아르",
       "top_items": [
         {
           "value": "기합의띠",
@@ -1163,23 +2060,11 @@
       "top_terastals": []
     },
     {
-      "id": "0303-00",
-      "name": "입치트",
+      "id": "0497-00",
+      "name": "샤로다",
       "top_items": [
         {
-          "value": "입치트나이트",
-          "count": 1,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0009-00",
-      "name": "거북왕",
-      "top_items": [
-        {
-          "value": "거북왕나이트",
+          "value": "먹다남은음식",
           "count": 1,
           "rate": 100.0
         }
@@ -1199,8 +2084,80 @@
       "top_terastals": []
     },
     {
-      "id": "0571-01",
-      "name": "조로아크",
+      "id": "0959-00",
+      "name": "두드리짱",
+      "top_items": [
+        {
+          "value": "풍선",
+          "count": 1,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0707-00",
+      "name": "클레피",
+      "top_items": [
+        {
+          "value": "빛의점토",
+          "count": 1,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0470-00",
+      "name": "리피아",
+      "top_items": [
+        {
+          "value": "생명의구슬",
+          "count": 1,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0038-00",
+      "name": "나인테일",
+      "top_items": [
+        {
+          "value": "구애스카프",
+          "count": 1,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0080-00",
+      "name": "야도란",
+      "top_items": [
+        {
+          "value": "야도란나이트",
+          "count": 1,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0475-00",
+      "name": "엘레이드",
+      "top_items": [
+        {
+          "value": "엘레이드나이트",
+          "count": 1,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0930-00",
+      "name": "올리르바",
       "top_items": [
         {
           "value": "기합의띠",
@@ -1211,11 +2168,11 @@
       "top_terastals": []
     },
     {
-      "id": "0681-00",
-      "name": "킬가르도",
+      "id": "0472-00",
+      "name": "글라이온",
       "top_items": [
         {
-          "value": "생명의구슬",
+          "value": "플카열매",
           "count": 1,
           "rate": 100.0
         }
@@ -1223,11 +2180,11 @@
       "top_terastals": []
     },
     {
-      "id": "0398-00",
-      "name": "찌르호크",
+      "id": "0666-18",
+      "name": "비비용",
       "top_items": [
         {
-          "value": "찌르호크나이트",
+          "value": "먹다남은음식",
           "count": 1,
           "rate": 100.0
         }
@@ -1235,11 +2192,11 @@
       "top_terastals": []
     },
     {
-      "id": "0691-00",
-      "name": "드래캄",
+      "id": "0302-00",
+      "name": "깜까미",
       "top_items": [
         {
-          "value": "ドラミドナイト",
+          "value": "깜까미나이트",
           "count": 1,
           "rate": 100.0
         }
@@ -1247,47 +2204,11 @@
       "top_terastals": []
     },
     {
-      "id": "0937-00",
-      "name": "파라블레이즈",
+      "id": "0979-00",
+      "name": "저승갓숭",
       "top_items": [
         {
-          "value": "생명의구슬",
-          "count": 1,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0395-00",
-      "name": "엠페르트",
-      "top_items": [
-        {
-          "value": "슈캐열매",
-          "count": 1,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0428-00",
-      "name": "이어롭",
-      "top_items": [
-        {
-          "value": "이어롭나이트",
-          "count": 1,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0479-01",
-      "name": "로토무",
-      "top_items": [
-        {
-          "value": "유루열매",
+          "value": "자뭉열매",
           "count": 1,
           "rate": 100.0
         }
@@ -1296,6 +2217,534 @@
     }
   ],
   "teams": [
+    {
+      "rank": 1,
+      "rating": 2498.624,
+      "team": [
+        {
+          "id": "0448-00",
+          "name": "루카리오",
+          "form": "",
+          "type1": "격투",
+          "type2": "강철",
+          "terastal": "",
+          "item": "ルカリオナイトＺ",
+          "category": "一般"
+        },
+        {
+          "id": "0902-00",
+          "name": "대쓰여너",
+          "form": "수컷의 모습",
+          "type1": "물",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "신비의물방울",
+          "category": "一般"
+        },
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0143-00",
+          "name": "잠만보",
+          "form": "",
+          "type1": "노말",
+          "type2": "",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0038-01",
+          "name": "나인테일",
+          "form": "알로라의 모습",
+          "type1": "얼음",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "빛의점토",
+          "category": "一般"
+        },
+        {
+          "id": "0006-00",
+          "name": "리자몽",
+          "form": "",
+          "type1": "불꽃",
+          "type2": "비행",
+          "terastal": "",
+          "item": "리자몽나이트Y",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "rating": 2484.461,
+      "team": [
+        {
+          "id": "0448-00",
+          "name": "루카리오",
+          "form": "",
+          "type1": "격투",
+          "type2": "강철",
+          "terastal": "",
+          "item": "ルカリオナイトＺ",
+          "category": "一般"
+        },
+        {
+          "id": "0902-00",
+          "name": "대쓰여너",
+          "form": "수컷의 모습",
+          "type1": "물",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "신비의물방울",
+          "category": "一般"
+        },
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0143-00",
+          "name": "잠만보",
+          "form": "",
+          "type1": "노말",
+          "type2": "",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0038-01",
+          "name": "나인테일",
+          "form": "알로라의 모습",
+          "type1": "얼음",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "빛의점토",
+          "category": "一般"
+        },
+        {
+          "id": "0006-00",
+          "name": "리자몽",
+          "form": "",
+          "type1": "불꽃",
+          "type2": "비행",
+          "terastal": "",
+          "item": "리자몽나이트Y",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "rating": 2449.865,
+      "team": [
+        {
+          "id": "0450-00",
+          "name": "하마돈",
+          "form": "",
+          "type1": "땅",
+          "type2": "",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0448-00",
+          "name": "루카리오",
+          "form": "",
+          "type1": "격투",
+          "type2": "강철",
+          "terastal": "",
+          "item": "ルカリオナイトＺ",
+          "category": "一般"
+        },
+        {
+          "id": "0823-00",
+          "name": "아머까오",
+          "form": "",
+          "type1": "비행",
+          "type2": "강철",
+          "terastal": "",
+          "item": "울퉁불퉁멧",
+          "category": "一般"
+        },
+        {
+          "id": "0876-00",
+          "name": "에써르",
+          "form": "수컷의 모습",
+          "type1": "에스퍼",
+          "type2": "노말",
+          "terastal": "",
+          "item": "구애스카프",
+          "category": "一般"
+        },
+        {
+          "id": "0094-00",
+          "name": "팬텀",
+          "form": "",
+          "type1": "고스트",
+          "type2": "독",
+          "terastal": "",
+          "item": "팬텀나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0130-00",
+          "name": "갸라도스",
+          "form": "",
+          "type1": "물",
+          "type2": "비행",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "rating": 2448.5,
+      "team": [
+        {
+          "id": "0006-00",
+          "name": "리자몽",
+          "form": "",
+          "type1": "불꽃",
+          "type2": "비행",
+          "terastal": "",
+          "item": "리자몽나이트Y",
+          "category": "一般"
+        },
+        {
+          "id": "0473-00",
+          "name": "맘모꾸리",
+          "form": "",
+          "type1": "얼음",
+          "type2": "땅",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "1018-00",
+          "name": "브리두라스",
+          "form": "",
+          "type1": "강철",
+          "type2": "드래곤",
+          "terastal": "",
+          "item": "로플열매",
+          "category": "一般"
+        },
+        {
+          "id": "0778-00",
+          "name": "따라큐",
+          "form": "둔갑한 모습",
+          "type1": "고스트",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        },
+        {
+          "id": "0730-00",
+          "name": "누리레느",
+          "form": "",
+          "type1": "물",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0398-00",
+          "name": "찌르호크",
+          "form": "",
+          "type1": "노말",
+          "type2": "비행",
+          "terastal": "",
+          "item": "찌르호크나이트",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "rating": 2446.858,
+      "team": [
+        {
+          "id": "1018-00",
+          "name": "브리두라스",
+          "form": "",
+          "type1": "강철",
+          "type2": "드래곤",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0778-00",
+          "name": "따라큐",
+          "form": "둔갑한 모습",
+          "type1": "고스트",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        },
+        {
+          "id": "0376-00",
+          "name": "메타그로스",
+          "form": "",
+          "type1": "강철",
+          "type2": "에스퍼",
+          "terastal": "",
+          "item": "메타그로스나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0730-00",
+          "name": "누리레느",
+          "form": "",
+          "type1": "물",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0970-00",
+          "name": "킬라플로르",
+          "form": "",
+          "type1": "바위",
+          "type2": "독",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "ガブリアスナイトＺ",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "rating": 2443.214,
+      "team": [
+        {
+          "id": "0902-00",
+          "name": "대쓰여너",
+          "form": "수컷의 모습",
+          "type1": "물",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "구애스카프",
+          "category": "一般"
+        },
+        {
+          "id": "0952-00",
+          "name": "스코빌런",
+          "form": "",
+          "type1": "풀",
+          "type2": "불꽃",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0115-00",
+          "name": "캥카",
+          "form": "",
+          "type1": "노말",
+          "type2": "",
+          "terastal": "",
+          "item": "캥카나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0132-00",
+          "name": "메타몽",
+          "form": "",
+          "type1": "노말",
+          "type2": "",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "1000-00",
+          "name": "타부자고",
+          "form": "",
+          "type1": "강철",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "풍선",
+          "category": "一般"
+        },
+        {
+          "id": "0036-00",
+          "name": "픽시",
+          "form": "",
+          "type1": "페어리",
+          "type2": "",
+          "terastal": "",
+          "item": "픽시나이트",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "rating": 2441.422,
+      "team": [
+        {
+          "id": "0003-00",
+          "name": "이상해꽃",
+          "form": "",
+          "type1": "풀",
+          "type2": "독",
+          "terastal": "",
+          "item": "이상해꽃나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0939-00",
+          "name": "찌리배리",
+          "form": "",
+          "type1": "전기",
+          "type2": "",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0823-00",
+          "name": "아머까오",
+          "form": "",
+          "type1": "비행",
+          "type2": "강철",
+          "terastal": "",
+          "item": "울퉁불퉁멧",
+          "category": "一般"
+        },
+        {
+          "id": "0970-00",
+          "name": "킬라플로르",
+          "form": "",
+          "type1": "바위",
+          "type2": "독",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0658-00",
+          "name": "개굴닌자",
+          "form": "",
+          "type1": "물",
+          "type2": "악",
+          "terastal": "",
+          "item": "개굴닌자나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "rating": 2438.879,
+      "team": [
+        {
+          "id": "0448-00",
+          "name": "루카리오",
+          "form": "",
+          "type1": "격투",
+          "type2": "강철",
+          "terastal": "",
+          "item": "ルカリオナイトＺ",
+          "category": "一般"
+        },
+        {
+          "id": "0903-00",
+          "name": "포푸니크",
+          "form": "",
+          "type1": "격투",
+          "type2": "독",
+          "terastal": "",
+          "item": "풍선",
+          "category": "一般"
+        },
+        {
+          "id": "0902-00",
+          "name": "대쓰여너",
+          "form": "수컷의 모습",
+          "type1": "물",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "1018-00",
+          "name": "브리두라스",
+          "form": "",
+          "type1": "강철",
+          "type2": "드래곤",
+          "terastal": "",
+          "item": "레드카드",
+          "category": "一般"
+        },
+        {
+          "id": "0658-00",
+          "name": "개굴닌자",
+          "form": "",
+          "type1": "물",
+          "type2": "악",
+          "terastal": "",
+          "item": "개굴닌자나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0584-00",
+          "name": "배바닐라",
+          "form": "",
+          "type1": "얼음",
+          "type2": "",
+          "terastal": "",
+          "item": "빛의점토",
+          "category": "一般"
+        }
+      ]
+    },
     {
       "rank": 12,
       "rating": 2433.647,
@@ -1358,6 +2807,72 @@
           "type2": "",
           "terastal": "",
           "item": "울퉁불퉁멧",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "rating": 2390.932,
+      "team": [
+        {
+          "id": "0768-00",
+          "name": "갑주무사",
+          "form": "",
+          "type1": "벌레",
+          "type2": "물",
+          "terastal": "",
+          "item": "갑주무사나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0700-00",
+          "name": "님피아",
+          "form": "",
+          "type1": "페어리",
+          "type2": "",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "울퉁불퉁멧",
+          "category": "一般"
+        },
+        {
+          "id": "0998-00",
+          "name": "드닐레이브",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "얼음",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        },
+        {
+          "id": "0479-02",
+          "name": "로토무",
+          "form": "워시로토무",
+          "type1": "전기",
+          "type2": "물",
+          "terastal": "",
+          "item": "구애스카프",
+          "category": "一般"
+        },
+        {
+          "id": "0121-00",
+          "name": "아쿠스타",
+          "form": "",
+          "type1": "물",
+          "type2": "에스퍼",
+          "terastal": "",
+          "item": "아쿠스타나이트",
           "category": "一般"
         }
       ]
@@ -1429,6 +2944,402 @@
       ]
     },
     {
+      "rank": 41,
+      "rating": 2359.356,
+      "team": [
+        {
+          "id": "0359-00",
+          "name": "앱솔",
+          "form": "",
+          "type1": "악",
+          "type2": "",
+          "terastal": "",
+          "item": "アブソルナイトＺ",
+          "category": "一般"
+        },
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0876-00",
+          "name": "에써르",
+          "form": "수컷의 모습",
+          "type1": "에스퍼",
+          "type2": "노말",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0902-00",
+          "name": "대쓰여너",
+          "form": "수컷의 모습",
+          "type1": "물",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "저주의부적",
+          "category": "一般"
+        },
+        {
+          "id": "0823-00",
+          "name": "아머까오",
+          "form": "",
+          "type1": "비행",
+          "type2": "강철",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0670-05",
+          "name": "플라엣테",
+          "form": "영원의 꽃",
+          "type1": "페어리",
+          "type2": "",
+          "terastal": "",
+          "item": "플라엣테나이트",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "rating": 2351.872,
+      "team": [
+        {
+          "id": "0812-00",
+          "name": "고릴타",
+          "form": "",
+          "type1": "풀",
+          "type2": "",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        },
+        {
+          "id": "0730-00",
+          "name": "누리레느",
+          "form": "",
+          "type1": "물",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0448-00",
+          "name": "루카리오",
+          "form": "",
+          "type1": "격투",
+          "type2": "강철",
+          "terastal": "",
+          "item": "ルカリオナイトＺ",
+          "category": "一般"
+        },
+        {
+          "id": "0937-00",
+          "name": "파라블레이즈",
+          "form": "",
+          "type1": "불꽃",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0248-00",
+          "name": "마기라스",
+          "form": "",
+          "type1": "바위",
+          "type2": "악",
+          "terastal": "",
+          "item": "마기라스나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0149-00",
+          "name": "망나뇽",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "rating": 2351.023,
+      "team": [
+        {
+          "id": "0450-00",
+          "name": "하마돈",
+          "form": "",
+          "type1": "땅",
+          "type2": "",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0149-00",
+          "name": "망나뇽",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "망나뇽나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0681-00",
+          "name": "킬가르도",
+          "form": "실드폼",
+          "type1": "강철",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "저주의부적",
+          "category": "一般"
+        },
+        {
+          "id": "0197-00",
+          "name": "블래키",
+          "form": "",
+          "type1": "악",
+          "type2": "",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0658-00",
+          "name": "개굴닌자",
+          "form": "",
+          "type1": "물",
+          "type2": "악",
+          "terastal": "",
+          "item": "개굴닌자나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0748-00",
+          "name": "더시마사리",
+          "form": "",
+          "type1": "독",
+          "type2": "물",
+          "terastal": "",
+          "item": "슈캐열매",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "rating": 2348.983,
+      "team": [
+        {
+          "id": "0450-00",
+          "name": "하마돈",
+          "form": "",
+          "type1": "땅",
+          "type2": "",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0149-00",
+          "name": "망나뇽",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "망나뇽나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0681-00",
+          "name": "킬가르도",
+          "form": "실드폼",
+          "type1": "강철",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "저주의부적",
+          "category": "一般"
+        },
+        {
+          "id": "0121-00",
+          "name": "아쿠스타",
+          "form": "",
+          "type1": "물",
+          "type2": "에스퍼",
+          "terastal": "",
+          "item": "아쿠스타나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0983-00",
+          "name": "대도각참",
+          "form": "",
+          "type1": "악",
+          "type2": "강철",
+          "terastal": "",
+          "item": "리샘열매",
+          "category": "一般"
+        },
+        {
+          "id": "0730-00",
+          "name": "누리레느",
+          "form": "",
+          "type1": "물",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 53,
+      "rating": 2347.733,
+      "team": [
+        {
+          "id": "0450-00",
+          "name": "하마돈",
+          "form": "",
+          "type1": "땅",
+          "type2": "",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0373-00",
+          "name": "보만다",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "보만다나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0706-01",
+          "name": "미끄래곤",
+          "form": "히스이의 모습",
+          "type1": "강철",
+          "type2": "드래곤",
+          "terastal": "",
+          "item": "슈캐열매",
+          "category": "一般"
+        },
+        {
+          "id": "0655-00",
+          "name": "마폭시",
+          "form": "",
+          "type1": "불꽃",
+          "type2": "에스퍼",
+          "terastal": "",
+          "item": "마폭시나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0395-00",
+          "name": "엠페르트",
+          "form": "",
+          "type1": "물",
+          "type2": "강철",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0812-00",
+          "name": "고릴타",
+          "form": "",
+          "type1": "풀",
+          "type2": "",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 61,
+      "rating": 2340.436,
+      "team": [
+        {
+          "id": "0812-00",
+          "name": "고릴타",
+          "form": "",
+          "type1": "풀",
+          "type2": "",
+          "terastal": "",
+          "item": "구애스카프",
+          "category": "一般"
+        },
+        {
+          "id": "0149-00",
+          "name": "망나뇽",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "망나뇽나이트",
+          "category": "一般"
+        },
+        {
+          "id": "1000-00",
+          "name": "타부자고",
+          "form": "",
+          "type1": "강철",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "울퉁불퉁멧",
+          "category": "一般"
+        },
+        {
+          "id": "0248-00",
+          "name": "마기라스",
+          "form": "",
+          "type1": "바위",
+          "type2": "악",
+          "terastal": "",
+          "item": "마기라스나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0450-00",
+          "name": "하마돈",
+          "form": "",
+          "type1": "땅",
+          "type2": "",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0748-00",
+          "name": "더시마사리",
+          "form": "",
+          "type1": "독",
+          "type2": "물",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        }
+      ]
+    },
+    {
       "rank": 63,
       "rating": 2340.12,
       "team": [
@@ -1490,6 +3401,270 @@
           "type2": "노말",
           "terastal": "",
           "item": "구애스카프",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 65,
+      "rating": 2339.502,
+      "team": [
+        {
+          "id": "0094-00",
+          "name": "팬텀",
+          "form": "",
+          "type1": "고스트",
+          "type2": "독",
+          "terastal": "",
+          "item": "팬텀나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0376-00",
+          "name": "메타그로스",
+          "form": "",
+          "type1": "강철",
+          "type2": "에스퍼",
+          "terastal": "",
+          "item": "메타그로스나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0479-01",
+          "name": "로토무",
+          "form": "히트로토무",
+          "type1": "전기",
+          "type2": "불꽃",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0730-00",
+          "name": "누리레느",
+          "form": "",
+          "type1": "물",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "유루열매",
+          "category": "一般"
+        },
+        {
+          "id": "0503-01",
+          "name": "대검귀",
+          "form": "히스이의 모습",
+          "type1": "물",
+          "type2": "악",
+          "terastal": "",
+          "item": "검은안경",
+          "category": "一般"
+        },
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "구애스카프",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 69,
+      "rating": 2337.747,
+      "team": [
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "구애스카프",
+          "category": "一般"
+        },
+        {
+          "id": "0094-00",
+          "name": "팬텀",
+          "form": "",
+          "type1": "고스트",
+          "type2": "독",
+          "terastal": "",
+          "item": "팬텀나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0939-00",
+          "name": "찌리배리",
+          "form": "",
+          "type1": "전기",
+          "type2": "",
+          "terastal": "",
+          "item": "슈캐열매",
+          "category": "一般"
+        },
+        {
+          "id": "0154-00",
+          "name": "메가니움",
+          "form": "",
+          "type1": "풀",
+          "type2": "",
+          "terastal": "",
+          "item": "메가니움나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0197-00",
+          "name": "블래키",
+          "form": "",
+          "type1": "악",
+          "type2": "",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0903-00",
+          "name": "포푸니크",
+          "form": "",
+          "type1": "격투",
+          "type2": "독",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 74,
+      "rating": 2335.677,
+      "team": [
+        {
+          "id": "0768-00",
+          "name": "갑주무사",
+          "form": "",
+          "type1": "벌레",
+          "type2": "물",
+          "terastal": "",
+          "item": "갑주무사나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0094-00",
+          "name": "팬텀",
+          "form": "",
+          "type1": "고스트",
+          "type2": "독",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0197-00",
+          "name": "블래키",
+          "form": "",
+          "type1": "악",
+          "type2": "",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0730-00",
+          "name": "누리레느",
+          "form": "",
+          "type1": "물",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "유루열매",
+          "category": "一般"
+        },
+        {
+          "id": "0149-00",
+          "name": "망나뇽",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "망나뇽나이트",
+          "category": "一般"
+        },
+        {
+          "id": "1000-00",
+          "name": "타부자고",
+          "form": "",
+          "type1": "강철",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "구애스카프",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 75,
+      "rating": 2335.07,
+      "team": [
+        {
+          "id": "0902-00",
+          "name": "대쓰여너",
+          "form": "수컷의 모습",
+          "type1": "물",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "저주의부적",
+          "category": "一般"
+        },
+        {
+          "id": "0448-00",
+          "name": "루카리오",
+          "form": "",
+          "type1": "격투",
+          "type2": "강철",
+          "terastal": "",
+          "item": "ルカリオナイトＺ",
+          "category": "一般"
+        },
+        {
+          "id": "0778-00",
+          "name": "따라큐",
+          "form": "둔갑한 모습",
+          "type1": "고스트",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        },
+        {
+          "id": "0908-00",
+          "name": "마스카나",
+          "form": "",
+          "type1": "풀",
+          "type2": "악",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0149-00",
+          "name": "망나뇽",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "망나뇽나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0450-00",
+          "name": "하마돈",
+          "form": "",
+          "type1": "땅",
+          "type2": "",
+          "terastal": "",
+          "item": "먹다남은음식",
           "category": "一般"
         }
       ]
@@ -1622,6 +3797,204 @@
           "type2": "독",
           "terastal": "",
           "item": "기합의띠",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 91,
+      "rating": 2325.129,
+      "team": [
+        {
+          "id": "0197-00",
+          "name": "블래키",
+          "form": "",
+          "type1": "악",
+          "type2": "",
+          "terastal": "",
+          "item": "로플열매",
+          "category": "一般"
+        },
+        {
+          "id": "0670-05",
+          "name": "플라엣테",
+          "form": "영원의 꽃",
+          "type1": "페어리",
+          "type2": "",
+          "terastal": "",
+          "item": "플라엣테나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0373-00",
+          "name": "보만다",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "보만다나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0681-00",
+          "name": "킬가르도",
+          "form": "실드폼",
+          "type1": "강철",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0479-01",
+          "name": "로토무",
+          "form": "히트로토무",
+          "type1": "전기",
+          "type2": "불꽃",
+          "terastal": "",
+          "item": "울퉁불퉁멧",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 92,
+      "rating": 2324.863,
+      "team": [
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "ガブリアスナイトＺ",
+          "category": "一般"
+        },
+        {
+          "id": "0970-00",
+          "name": "킬라플로르",
+          "form": "",
+          "type1": "바위",
+          "type2": "독",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0730-00",
+          "name": "누리레느",
+          "form": "",
+          "type1": "물",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0376-00",
+          "name": "메타그로스",
+          "form": "",
+          "type1": "강철",
+          "type2": "에스퍼",
+          "terastal": "",
+          "item": "메타그로스나이트",
+          "category": "一般"
+        },
+        {
+          "id": "1018-00",
+          "name": "브리두라스",
+          "form": "",
+          "type1": "강철",
+          "type2": "드래곤",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0778-00",
+          "name": "따라큐",
+          "form": "둔갑한 모습",
+          "type1": "고스트",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 96,
+      "rating": 2320.444,
+      "team": [
+        {
+          "id": "0635-00",
+          "name": "삼삼드래",
+          "form": "",
+          "type1": "악",
+          "type2": "드래곤",
+          "terastal": "",
+          "item": "구애스카프",
+          "category": "一般"
+        },
+        {
+          "id": "0376-00",
+          "name": "메타그로스",
+          "form": "",
+          "type1": "강철",
+          "type2": "에스퍼",
+          "terastal": "",
+          "item": "메타그로스나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0350-00",
+          "name": "밀로틱",
+          "form": "",
+          "type1": "물",
+          "type2": "",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0823-00",
+          "name": "아머까오",
+          "form": "",
+          "type1": "비행",
+          "type2": "강철",
+          "terastal": "",
+          "item": "울퉁불퉁멧",
+          "category": "一般"
+        },
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0670-05",
+          "name": "플라엣테",
+          "form": "영원의 꽃",
+          "type1": "페어리",
+          "type2": "",
+          "terastal": "",
+          "item": "플라엣테나이트",
           "category": "一般"
         }
       ]
@@ -1825,6 +4198,72 @@
       ]
     },
     {
+      "rank": 120,
+      "rating": 2300.897,
+      "team": [
+        {
+          "id": "0970-00",
+          "name": "킬라플로르",
+          "form": "",
+          "type1": "바위",
+          "type2": "독",
+          "terastal": "",
+          "item": "킬라플로르나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0149-00",
+          "name": "망나뇽",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "울퉁불퉁멧",
+          "category": "一般"
+        },
+        {
+          "id": "0448-00",
+          "name": "루카리오",
+          "form": "",
+          "type1": "격투",
+          "type2": "강철",
+          "terastal": "",
+          "item": "ルカリオナイトＺ",
+          "category": "一般"
+        },
+        {
+          "id": "0902-00",
+          "name": "대쓰여너",
+          "form": "수컷의 모습",
+          "type1": "물",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0858-00",
+          "name": "브리무음",
+          "form": "",
+          "type1": "에스퍼",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0778-00",
+          "name": "따라큐",
+          "form": "둔갑한 모습",
+          "type1": "고스트",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        }
+      ]
+    },
+    {
       "rank": 129,
       "rating": 2293.415,
       "team": [
@@ -1886,6 +4325,72 @@
           "type2": "강철",
           "terastal": "",
           "item": "울퉁불퉁멧",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 133,
+      "rating": 2289.386,
+      "team": [
+        {
+          "id": "0952-00",
+          "name": "스코빌런",
+          "form": "",
+          "type1": "풀",
+          "type2": "불꽃",
+          "terastal": "",
+          "item": "スコヴィラナイト",
+          "category": "一般"
+        },
+        {
+          "id": "0998-00",
+          "name": "드닐레이브",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "얼음",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0902-00",
+          "name": "대쓰여너",
+          "form": "수컷의 모습",
+          "type1": "물",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "저주의부적",
+          "category": "一般"
+        },
+        {
+          "id": "0115-00",
+          "name": "캥카",
+          "form": "",
+          "type1": "노말",
+          "type2": "",
+          "terastal": "",
+          "item": "캥카나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0778-00",
+          "name": "따라큐",
+          "form": "둔갑한 모습",
+          "type1": "고스트",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        },
+        {
+          "id": "0637-00",
+          "name": "불카모스",
+          "form": "",
+          "type1": "벌레",
+          "type2": "불꽃",
+          "terastal": "",
+          "item": "리샘열매",
           "category": "一般"
         }
       ]
@@ -1957,6 +4462,72 @@
       ]
     },
     {
+      "rank": 142,
+      "rating": 2284.271,
+      "team": [
+        {
+          "id": "0373-00",
+          "name": "보만다",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "보만다나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0450-00",
+          "name": "하마돈",
+          "form": "",
+          "type1": "땅",
+          "type2": "",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "1018-00",
+          "name": "브리두라스",
+          "form": "",
+          "type1": "강철",
+          "type2": "드래곤",
+          "terastal": "",
+          "item": "초점렌즈",
+          "category": "一般"
+        },
+        {
+          "id": "0006-00",
+          "name": "리자몽",
+          "form": "",
+          "type1": "불꽃",
+          "type2": "비행",
+          "terastal": "",
+          "item": "리자몽나이트Y",
+          "category": "一般"
+        },
+        {
+          "id": "0473-00",
+          "name": "맘모꾸리",
+          "form": "",
+          "type1": "얼음",
+          "type2": "땅",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0778-00",
+          "name": "따라큐",
+          "form": "둔갑한 모습",
+          "type1": "고스트",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        }
+      ]
+    },
+    {
       "rank": 147,
       "rating": 2282.854,
       "team": [
@@ -2018,6 +4589,72 @@
           "type2": "",
           "terastal": "",
           "item": "구애스카프",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 151,
+      "rating": 2282.195,
+      "team": [
+        {
+          "id": "0450-00",
+          "name": "하마돈",
+          "form": "",
+          "type1": "땅",
+          "type2": "",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0373-00",
+          "name": "보만다",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "보만다나이트",
+          "category": "一般"
+        },
+        {
+          "id": "1000-00",
+          "name": "타부자고",
+          "form": "",
+          "type1": "강철",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "구애스카프",
+          "category": "一般"
+        },
+        {
+          "id": "0768-00",
+          "name": "갑주무사",
+          "form": "",
+          "type1": "벌레",
+          "type2": "물",
+          "terastal": "",
+          "item": "갑주무사나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0730-00",
+          "name": "누리레느",
+          "form": "",
+          "type1": "물",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0998-00",
+          "name": "드닐레이브",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "얼음",
+          "terastal": "",
+          "item": "드닐레이브나이트",
           "category": "一般"
         }
       ]
@@ -2155,6 +4792,138 @@
       ]
     },
     {
+      "rank": 170,
+      "rating": 2279.086,
+      "team": [
+        {
+          "id": "0248-00",
+          "name": "마기라스",
+          "form": "",
+          "type1": "바위",
+          "type2": "악",
+          "terastal": "",
+          "item": "보송보송바위",
+          "category": "一般"
+        },
+        {
+          "id": "0530-00",
+          "name": "몰드류",
+          "form": "",
+          "type1": "땅",
+          "type2": "강철",
+          "terastal": "",
+          "item": "생명의구슬",
+          "category": "一般"
+        },
+        {
+          "id": "0373-00",
+          "name": "보만다",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "보만다나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0730-00",
+          "name": "누리레느",
+          "form": "",
+          "type1": "물",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0768-00",
+          "name": "갑주무사",
+          "form": "",
+          "type1": "벌레",
+          "type2": "물",
+          "terastal": "",
+          "item": "갑주무사나이트",
+          "category": "一般"
+        },
+        {
+          "id": "1000-00",
+          "name": "타부자고",
+          "form": "",
+          "type1": "강철",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "슈캐열매",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 172,
+      "rating": 2278.071,
+      "team": [
+        {
+          "id": "0376-00",
+          "name": "메타그로스",
+          "form": "",
+          "type1": "강철",
+          "type2": "에스퍼",
+          "terastal": "",
+          "item": "메타그로스나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0768-00",
+          "name": "갑주무사",
+          "form": "",
+          "type1": "벌레",
+          "type2": "물",
+          "terastal": "",
+          "item": "갑주무사나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0730-00",
+          "name": "누리레느",
+          "form": "",
+          "type1": "물",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "풍선",
+          "category": "一般"
+        },
+        {
+          "id": "1018-00",
+          "name": "브리두라스",
+          "form": "",
+          "type1": "강철",
+          "type2": "드래곤",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0445-00",
+          "name": "한카리아스",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "땅",
+          "terastal": "",
+          "item": "ガブリアスナイトＺ",
+          "category": "一般"
+        },
+        {
+          "id": "0815-00",
+          "name": "에이스번",
+          "form": "",
+          "type1": "불꽃",
+          "type2": "",
+          "terastal": "",
+          "item": "광각렌즈",
+          "category": "一般"
+        }
+      ]
+    },
+    {
       "rank": 173,
       "rating": 2277.94,
       "team": [
@@ -2221,83 +4990,27 @@
       ]
     },
     {
-      "rank": 205,
-      "rating": 2273.957,
+      "rank": 174,
+      "rating": 2277.301,
       "team": [
         {
-          "id": "0303-00",
-          "name": "입치트",
-          "form": "",
-          "type1": "강철",
-          "type2": "페어리",
-          "terastal": "",
-          "item": "입치트나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0006-00",
-          "name": "리자몽",
-          "form": "",
-          "type1": "불꽃",
-          "type2": "비행",
-          "terastal": "",
-          "item": "리자몽나이트X",
-          "category": "一般"
-        },
-        {
-          "id": "0445-00",
-          "name": "한카리아스",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "땅",
-          "terastal": "",
-          "item": "하반열매",
-          "category": "一般"
-        },
-        {
-          "id": "0730-00",
-          "name": "누리레느",
-          "form": "",
+          "id": "0902-00",
+          "name": "대쓰여너",
+          "form": "수컷의 모습",
           "type1": "물",
-          "type2": "페어리",
+          "type2": "고스트",
           "terastal": "",
-          "item": "자뭉열매",
+          "item": "신비의물방울",
           "category": "一般"
         },
         {
-          "id": "0778-00",
-          "name": "따라큐",
-          "form": "둔갑한 모습",
-          "type1": "고스트",
-          "type2": "페어리",
-          "terastal": "",
-          "item": "ようせいのハネ",
-          "category": "一般"
-        },
-        {
-          "id": "0658-00",
-          "name": "개굴닌자",
+          "id": "0450-00",
+          "name": "하마돈",
           "form": "",
-          "type1": "물",
-          "type2": "악",
+          "type1": "땅",
+          "type2": "",
           "terastal": "",
-          "item": "기합의띠",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 208,
-      "rating": 2273.477,
-      "team": [
-        {
-          "id": "0768-00",
-          "name": "갑주무사",
-          "form": "",
-          "type1": "벌레",
-          "type2": "물",
-          "terastal": "",
-          "item": "갑주무사나이트",
+          "item": "울퉁불퉁멧",
           "category": "一般"
         },
         {
@@ -2311,23 +5024,13 @@
           "category": "一般"
         },
         {
-          "id": "0445-00",
-          "name": "한카리아스",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "땅",
+          "id": "0670-05",
+          "name": "플라엣테",
+          "form": "영원의 꽃",
+          "type1": "페어리",
+          "type2": "",
           "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0902-00",
-          "name": "대쓰여너",
-          "form": "수컷의 모습",
-          "type1": "물",
-          "type2": "고스트",
-          "terastal": "",
-          "item": "저주의부적",
+          "item": "플라엣테나이트",
           "category": "一般"
         },
         {
@@ -2337,41 +5040,61 @@
           "type1": "강철",
           "type2": "드래곤",
           "terastal": "",
-          "item": "광각렌즈",
+          "item": "자뭉열매",
           "category": "一般"
         },
         {
-          "id": "0132-00",
-          "name": "메타몽",
+          "id": "0908-00",
+          "name": "마스카나",
           "form": "",
-          "type1": "노말",
-          "type2": "",
+          "type1": "풀",
+          "type2": "악",
           "terastal": "",
-          "item": "레드카드",
+          "item": "생명의구슬",
           "category": "一般"
         }
       ]
     },
     {
-      "rank": 212,
-      "rating": 2273.096,
+      "rank": 179,
+      "rating": 2276.457,
       "team": [
         {
-          "id": "0952-00",
-          "name": "스코빌런",
+          "id": "0445-00",
+          "name": "한카리아스",
           "form": "",
-          "type1": "풀",
-          "type2": "불꽃",
+          "type1": "드래곤",
+          "type2": "땅",
           "terastal": "",
-          "item": "スコヴィラナイト",
+          "item": "ガブリアスナイトＺ",
           "category": "一般"
         },
         {
-          "id": "0902-00",
-          "name": "대쓰여너",
-          "form": "수컷의 모습",
-          "type1": "물",
-          "type2": "고스트",
+          "id": "0448-00",
+          "name": "루카리오",
+          "form": "",
+          "type1": "격투",
+          "type2": "강철",
+          "terastal": "",
+          "item": "ルカリオナイトＺ",
+          "category": "一般"
+        },
+        {
+          "id": "0778-00",
+          "name": "따라큐",
+          "form": "둔갑한 모습",
+          "type1": "고스트",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "초점렌즈",
+          "category": "一般"
+        },
+        {
+          "id": "0956-00",
+          "name": "클레스퍼트라",
+          "form": "",
+          "type1": "에스퍼",
+          "type2": "",
           "terastal": "",
           "item": "기합의띠",
           "category": "一般"
@@ -2387,40 +5110,20 @@
           "category": "一般"
         },
         {
-          "id": "0998-00",
-          "name": "드닐레이브",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "얼음",
-          "terastal": "",
-          "item": "드닐레이브나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0026-00",
-          "name": "라이츄",
-          "form": "",
-          "type1": "전기",
-          "type2": "",
-          "terastal": "",
-          "item": "ライチュウナイトＹ",
-          "category": "一般"
-        },
-        {
-          "id": "0730-00",
-          "name": "누리레느",
+          "id": "0658-00",
+          "name": "개굴닌자",
           "form": "",
           "type1": "물",
-          "type2": "페어리",
+          "type2": "악",
           "terastal": "",
-          "item": "신비의물방울",
+          "item": "개굴닌자나이트",
           "category": "一般"
         }
       ]
     },
     {
-      "rank": 237,
-      "rating": 2270.494,
+      "rank": 185,
+      "rating": 2275.823,
       "team": [
         {
           "id": "0448-00",
@@ -2433,927 +5136,13 @@
           "category": "一般"
         },
         {
-          "id": "0450-00",
-          "name": "하마돈",
-          "form": "",
-          "type1": "땅",
-          "type2": "",
-          "terastal": "",
-          "item": "자뭉열매",
-          "category": "一般"
-        },
-        {
-          "id": "0009-00",
-          "name": "거북왕",
-          "form": "",
-          "type1": "물",
-          "type2": "",
-          "terastal": "",
-          "item": "거북왕나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0812-00",
-          "name": "고릴타",
-          "form": "",
-          "type1": "풀",
-          "type2": "",
-          "terastal": "",
-          "item": "구애스카프",
-          "category": "一般"
-        },
-        {
-          "id": "0758-00",
-          "name": "염뉴트",
-          "form": "",
-          "type1": "독",
-          "type2": "불꽃",
-          "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0571-01",
-          "name": "조로아크",
-          "form": "히스이의 모습",
-          "type1": "노말",
-          "type2": "고스트",
-          "terastal": "",
-          "item": "기합의띠",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 239,
-      "rating": 2270.392,
-      "team": [
-        {
-          "id": "0450-00",
-          "name": "하마돈",
-          "form": "",
-          "type1": "땅",
-          "type2": "",
-          "terastal": "",
-          "item": "자뭉열매",
-          "category": "一般"
-        },
-        {
-          "id": "0815-00",
-          "name": "에이스번",
-          "form": "",
-          "type1": "불꽃",
-          "type2": "",
-          "terastal": "",
-          "item": "구애스카프",
-          "category": "一般"
-        },
-        {
           "id": "0730-00",
           "name": "누리레느",
           "form": "",
           "type1": "물",
           "type2": "페어리",
           "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0373-00",
-          "name": "보만다",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "비행",
-          "terastal": "",
-          "item": "보만다나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0768-00",
-          "name": "갑주무사",
-          "form": "",
-          "type1": "벌레",
-          "type2": "물",
-          "terastal": "",
-          "item": "갑주무사나이트",
-          "category": "一般"
-        },
-        {
-          "id": "1000-00",
-          "name": "타부자고",
-          "form": "",
-          "type1": "강철",
-          "type2": "고스트",
-          "terastal": "",
-          "item": "슈캐열매",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 244,
-      "rating": 2269.992,
-      "team": [
-        {
-          "id": "0376-00",
-          "name": "메타그로스",
-          "form": "",
-          "type1": "강철",
-          "type2": "에스퍼",
-          "terastal": "",
-          "item": "메타그로스나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0006-00",
-          "name": "리자몽",
-          "form": "",
-          "type1": "불꽃",
-          "type2": "비행",
-          "terastal": "",
-          "item": "리자몽나이트X",
-          "category": "一般"
-        },
-        {
-          "id": "0778-00",
-          "name": "따라큐",
-          "form": "둔갑한 모습",
-          "type1": "고스트",
-          "type2": "페어리",
-          "terastal": "",
-          "item": "저주의부적",
-          "category": "一般"
-        },
-        {
-          "id": "0730-00",
-          "name": "누리레느",
-          "form": "",
-          "type1": "물",
-          "type2": "페어리",
-          "terastal": "",
-          "item": "자뭉열매",
-          "category": "一般"
-        },
-        {
-          "id": "1018-00",
-          "name": "브리두라스",
-          "form": "",
-          "type1": "강철",
-          "type2": "드래곤",
-          "terastal": "",
-          "item": "풍선",
-          "category": "一般"
-        },
-        {
-          "id": "0445-00",
-          "name": "한카리아스",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "땅",
-          "terastal": "",
-          "item": "구애스카프",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 275,
-      "rating": 2265.112,
-      "team": [
-        {
-          "id": "0923-00",
-          "name": "빠르모트",
-          "form": "",
-          "type1": "전기",
-          "type2": "격투",
-          "terastal": "",
           "item": "기합의띠",
-          "category": "一般"
-        },
-        {
-          "id": "0006-00",
-          "name": "리자몽",
-          "form": "",
-          "type1": "불꽃",
-          "type2": "비행",
-          "terastal": "",
-          "item": "리자몽나이트X",
-          "category": "一般"
-        },
-        {
-          "id": "0445-00",
-          "name": "한카리아스",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "땅",
-          "terastal": "",
-          "item": "구애스카프",
-          "category": "一般"
-        },
-        {
-          "id": "0730-00",
-          "name": "누리레느",
-          "form": "",
-          "type1": "물",
-          "type2": "페어리",
-          "terastal": "",
-          "item": "자뭉열매",
-          "category": "一般"
-        },
-        {
-          "id": "0778-00",
-          "name": "따라큐",
-          "form": "둔갑한 모습",
-          "type1": "고스트",
-          "type2": "페어리",
-          "terastal": "",
-          "item": "생명의구슬",
-          "category": "一般"
-        },
-        {
-          "id": "0998-00",
-          "name": "드닐레이브",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "얼음",
-          "terastal": "",
-          "item": "리샘열매",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 296,
-      "rating": 2261.014,
-      "team": [
-        {
-          "id": "0658-00",
-          "name": "개굴닌자",
-          "form": "",
-          "type1": "물",
-          "type2": "악",
-          "terastal": "",
-          "item": "기합의띠",
-          "category": "一般"
-        },
-        {
-          "id": "0149-00",
-          "name": "망나뇽",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "비행",
-          "terastal": "",
-          "item": "망나뇽나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0212-00",
-          "name": "핫삼",
-          "form": "",
-          "type1": "벌레",
-          "type2": "강철",
-          "terastal": "",
-          "item": "핫삼나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0445-00",
-          "name": "한카리아스",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "땅",
-          "terastal": "",
-          "item": "구애스카프",
-          "category": "一般"
-        },
-        {
-          "id": "0036-00",
-          "name": "픽시",
-          "form": "",
-          "type1": "페어리",
-          "type2": "",
-          "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0681-00",
-          "name": "킬가르도",
-          "form": "실드폼",
-          "type1": "강철",
-          "type2": "고스트",
-          "terastal": "",
-          "item": "생명의구슬",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 425,
-      "rating": 2201.25,
-      "team": [
-        {
-          "id": "0398-00",
-          "name": "찌르호크",
-          "form": "",
-          "type1": "노말",
-          "type2": "비행",
-          "terastal": "",
-          "item": "찌르호크나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0902-00",
-          "name": "대쓰여너",
-          "form": "수컷의 모습",
-          "type1": "물",
-          "type2": "고스트",
-          "terastal": "",
-          "item": "저주의부적",
-          "category": "一般"
-        },
-        {
-          "id": "0983-00",
-          "name": "대도각참",
-          "form": "",
-          "type1": "악",
-          "type2": "강철",
-          "terastal": "",
-          "item": "리샘열매",
-          "category": "一般"
-        },
-        {
-          "id": "0071-00",
-          "name": "우츠보트",
-          "form": "",
-          "type1": "풀",
-          "type2": "독",
-          "terastal": "",
-          "item": "우츠보트나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0923-00",
-          "name": "빠르모트",
-          "form": "",
-          "type1": "전기",
-          "type2": "격투",
-          "terastal": "",
-          "item": "기합의띠",
-          "category": "一般"
-        },
-        {
-          "id": "1018-00",
-          "name": "브리두라스",
-          "form": "",
-          "type1": "강철",
-          "type2": "드래곤",
-          "terastal": "",
-          "item": "풍선",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 479,
-      "rating": 2176.499,
-      "team": [
-        {
-          "id": "0691-00",
-          "name": "드래캄",
-          "form": "",
-          "type1": "독",
-          "type2": "드래곤",
-          "terastal": "",
-          "item": "ドラミドナイト",
-          "category": "一般"
-        },
-        {
-          "id": "0199-01",
-          "name": "야도킹",
-          "form": "가라르의 모습",
-          "type1": "독",
-          "type2": "에스퍼",
-          "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0450-00",
-          "name": "하마돈",
-          "form": "",
-          "type1": "땅",
-          "type2": "",
-          "terastal": "",
-          "item": "자뭉열매",
-          "category": "一般"
-        },
-        {
-          "id": "0823-00",
-          "name": "아머까오",
-          "form": "",
-          "type1": "비행",
-          "type2": "강철",
-          "terastal": "",
-          "item": "울퉁불퉁멧",
-          "category": "一般"
-        },
-        {
-          "id": "0983-00",
-          "name": "대도각참",
-          "form": "",
-          "type1": "악",
-          "type2": "강철",
-          "terastal": "",
-          "item": "유루열매",
-          "category": "一般"
-        },
-        {
-          "id": "0006-00",
-          "name": "리자몽",
-          "form": "",
-          "type1": "불꽃",
-          "type2": "비행",
-          "terastal": "",
-          "item": "리자몽나이트Y",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 497,
-      "rating": 2169.943,
-      "team": [
-        {
-          "id": "0670-05",
-          "name": "플라엣테",
-          "form": "영원의 꽃",
-          "type1": "페어리",
-          "type2": "",
-          "terastal": "",
-          "item": "플라엣테나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0823-00",
-          "name": "아머까오",
-          "form": "",
-          "type1": "비행",
-          "type2": "강철",
-          "terastal": "",
-          "item": "울퉁불퉁멧",
-          "category": "一般"
-        },
-        {
-          "id": "0748-00",
-          "name": "더시마사리",
-          "form": "",
-          "type1": "독",
-          "type2": "물",
-          "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0908-00",
-          "name": "마스카나",
-          "form": "",
-          "type1": "풀",
-          "type2": "악",
-          "terastal": "",
-          "item": "생명의구슬",
-          "category": "一般"
-        },
-        {
-          "id": "0445-00",
-          "name": "한카리아스",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "땅",
-          "terastal": "",
-          "item": "ガブリアスナイトＺ",
-          "category": "一般"
-        },
-        {
-          "id": "0655-00",
-          "name": "마폭시",
-          "form": "",
-          "type1": "불꽃",
-          "type2": "에스퍼",
-          "terastal": "",
-          "item": "마폭시나이트",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 511,
-      "rating": 2168.073,
-      "team": [
-        {
-          "id": "0952-00",
-          "name": "스코빌런",
-          "form": "",
-          "type1": "풀",
-          "type2": "불꽃",
-          "terastal": "",
-          "item": "スコヴィラナイト",
-          "category": "一般"
-        },
-        {
-          "id": "0445-00",
-          "name": "한카리아스",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "땅",
-          "terastal": "",
-          "item": "구애스카프",
-          "category": "一般"
-        },
-        {
-          "id": "0036-00",
-          "name": "픽시",
-          "form": "",
-          "type1": "페어리",
-          "type2": "",
-          "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0655-00",
-          "name": "마폭시",
-          "form": "",
-          "type1": "불꽃",
-          "type2": "에스퍼",
-          "terastal": "",
-          "item": "마폭시나이트",
-          "category": "一般"
-        },
-        {
-          "id": "1000-00",
-          "name": "타부자고",
-          "form": "",
-          "type1": "강철",
-          "type2": "고스트",
-          "terastal": "",
-          "item": "풍선",
-          "category": "一般"
-        },
-        {
-          "id": "0748-00",
-          "name": "더시마사리",
-          "form": "",
-          "type1": "독",
-          "type2": "물",
-          "terastal": "",
-          "item": "아름다운허물",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 614,
-      "rating": 2152.167,
-      "team": [
-        {
-          "id": "0026-00",
-          "name": "라이츄",
-          "form": "",
-          "type1": "전기",
-          "type2": "",
-          "terastal": "",
-          "item": "ライチュウナイトＹ",
-          "category": "一般"
-        },
-        {
-          "id": "0998-00",
-          "name": "드닐레이브",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "얼음",
-          "terastal": "",
-          "item": "기합의띠",
-          "category": "一般"
-        },
-        {
-          "id": "0071-00",
-          "name": "우츠보트",
-          "form": "",
-          "type1": "풀",
-          "type2": "독",
-          "terastal": "",
-          "item": "우츠보트나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0730-00",
-          "name": "누리레느",
-          "form": "",
-          "type1": "물",
-          "type2": "페어리",
-          "terastal": "",
-          "item": "풍선",
-          "category": "一般"
-        },
-        {
-          "id": "0876-00",
-          "name": "에써르",
-          "form": "수컷의 모습",
-          "type1": "에스퍼",
-          "type2": "노말",
-          "terastal": "",
-          "item": "구애스카프",
-          "category": "一般"
-        },
-        {
-          "id": "0823-00",
-          "name": "아머까오",
-          "form": "",
-          "type1": "비행",
-          "type2": "강철",
-          "terastal": "",
-          "item": "울퉁불퉁멧",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 669,
-      "rating": 2146.78,
-      "team": [
-        {
-          "id": "0071-00",
-          "name": "우츠보트",
-          "form": "",
-          "type1": "풀",
-          "type2": "독",
-          "terastal": "",
-          "item": "우츠보트나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0952-00",
-          "name": "스코빌런",
-          "form": "",
-          "type1": "풀",
-          "type2": "불꽃",
-          "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0902-00",
-          "name": "대쓰여너",
-          "form": "수컷의 모습",
-          "type1": "물",
-          "type2": "고스트",
-          "terastal": "",
-          "item": "구애스카프",
-          "category": "一般"
-        },
-        {
-          "id": "0658-00",
-          "name": "개굴닌자",
-          "form": "",
-          "type1": "물",
-          "type2": "악",
-          "terastal": "",
-          "item": "기합의띠",
-          "category": "一般"
-        },
-        {
-          "id": "0130-00",
-          "name": "갸라도스",
-          "form": "",
-          "type1": "물",
-          "type2": "비행",
-          "terastal": "",
-          "item": "갸라도스나이트",
-          "category": "一般"
-        },
-        {
-          "id": "1018-00",
-          "name": "브리두라스",
-          "form": "",
-          "type1": "강철",
-          "type2": "드래곤",
-          "terastal": "",
-          "item": "슈캐열매",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 702,
-      "rating": 2143.876,
-      "team": [
-        {
-          "id": "0445-00",
-          "name": "한카리아스",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "땅",
-          "terastal": "",
-          "item": "기합의띠",
-          "category": "一般"
-        },
-        {
-          "id": "0376-00",
-          "name": "메타그로스",
-          "form": "",
-          "type1": "강철",
-          "type2": "에스퍼",
-          "terastal": "",
-          "item": "메타그로스나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0479-02",
-          "name": "로토무",
-          "form": "워시로토무",
-          "type1": "전기",
-          "type2": "물",
-          "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0937-00",
-          "name": "파라블레이즈",
-          "form": "",
-          "type1": "불꽃",
-          "type2": "고스트",
-          "terastal": "",
-          "item": "생명의구슬",
-          "category": "一般"
-        },
-        {
-          "id": "0670-05",
-          "name": "플라엣테",
-          "form": "영원의 꽃",
-          "type1": "페어리",
-          "type2": "",
-          "terastal": "",
-          "item": "플라엣테나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0876-00",
-          "name": "에써르",
-          "form": "수컷의 모습",
-          "type1": "에스퍼",
-          "type2": "노말",
-          "terastal": "",
-          "item": "구애스카프",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 705,
-      "rating": 2143.793,
-      "team": [
-        {
-          "id": "0197-00",
-          "name": "블래키",
-          "form": "",
-          "type1": "악",
-          "type2": "",
-          "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0149-00",
-          "name": "망나뇽",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "비행",
-          "terastal": "",
-          "item": "망나뇽나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0445-00",
-          "name": "한카리아스",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "땅",
-          "terastal": "",
-          "item": "구애스카프",
-          "category": "一般"
-        },
-        {
-          "id": "0812-00",
-          "name": "고릴타",
-          "form": "",
-          "type1": "풀",
-          "type2": "",
-          "terastal": "",
-          "item": "기적의씨",
-          "category": "一般"
-        },
-        {
-          "id": "0939-00",
-          "name": "찌리배리",
-          "form": "",
-          "type1": "전기",
-          "type2": "",
-          "terastal": "",
-          "item": "슈캐열매",
-          "category": "一般"
-        },
-        {
-          "id": "0094-00",
-          "name": "팬텀",
-          "form": "",
-          "type1": "고스트",
-          "type2": "독",
-          "terastal": "",
-          "item": "팬텀나이트",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 730,
-      "rating": 2141.795,
-      "team": [
-        {
-          "id": "0908-00",
-          "name": "마스카나",
-          "form": "",
-          "type1": "풀",
-          "type2": "악",
-          "terastal": "",
-          "item": "기합의띠",
-          "category": "一般"
-        },
-        {
-          "id": "0911-00",
-          "name": "라우드본",
-          "form": "",
-          "type1": "불꽃",
-          "type2": "고스트",
-          "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0670-05",
-          "name": "플라엣테",
-          "form": "영원의 꽃",
-          "type1": "페어리",
-          "type2": "",
-          "terastal": "",
-          "item": "플라엣테나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0395-00",
-          "name": "엠페르트",
-          "form": "",
-          "type1": "물",
-          "type2": "강철",
-          "terastal": "",
-          "item": "슈캐열매",
-          "category": "一般"
-        },
-        {
-          "id": "0445-00",
-          "name": "한카리아스",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "땅",
-          "terastal": "",
-          "item": "자뭉열매",
-          "category": "一般"
-        },
-        {
-          "id": "0130-00",
-          "name": "갸라도스",
-          "form": "",
-          "type1": "물",
-          "type2": "비행",
-          "terastal": "",
-          "item": "갸라도스나이트",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 799,
-      "rating": 2137.277,
-      "team": [
-        {
-          "id": "0376-00",
-          "name": "메타그로스",
-          "form": "",
-          "type1": "강철",
-          "type2": "에스퍼",
-          "terastal": "",
-          "item": "메타그로스나이트",
           "category": "一般"
         },
         {
@@ -3367,33 +5156,155 @@
           "category": "一般"
         },
         {
-          "id": "0908-00",
-          "name": "마스카나",
+          "id": "0197-00",
+          "name": "블래키",
           "form": "",
-          "type1": "풀",
-          "type2": "악",
+          "type1": "악",
+          "type2": "",
           "terastal": "",
-          "item": "구애스카프",
+          "item": "먹다남은음식",
           "category": "一般"
         },
         {
-          "id": "0730-00",
-          "name": "누리레느",
-          "form": "",
-          "type1": "물",
-          "type2": "페어리",
+          "id": "0199-01",
+          "name": "야도킹",
+          "form": "가라르의 모습",
+          "type1": "독",
+          "type2": "에스퍼",
           "terastal": "",
-          "item": "자뭉열매",
+          "item": "풍선",
           "category": "一般"
         },
         {
-          "id": "0006-00",
-          "name": "리자몽",
+          "id": "0373-00",
+          "name": "보만다",
           "form": "",
-          "type1": "불꽃",
+          "type1": "드래곤",
           "type2": "비행",
           "terastal": "",
-          "item": "리자몽나이트Y",
+          "item": "보만다나이트",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 186,
+      "rating": 2275.801,
+      "team": [
+        {
+          "id": "0970-00",
+          "name": "킬라플로르",
+          "form": "",
+          "type1": "바위",
+          "type2": "독",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0149-00",
+          "name": "망나뇽",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "망나뇽나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0479-02",
+          "name": "로토무",
+          "form": "워시로토무",
+          "type1": "전기",
+          "type2": "물",
+          "terastal": "",
+          "item": "유루열매",
+          "category": "一般"
+        },
+        {
+          "id": "0768-00",
+          "name": "갑주무사",
+          "form": "",
+          "type1": "벌레",
+          "type2": "물",
+          "terastal": "",
+          "item": "갑주무사나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0197-00",
+          "name": "블래키",
+          "form": "",
+          "type1": "악",
+          "type2": "",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0199-01",
+          "name": "야도킹",
+          "form": "가라르의 모습",
+          "type1": "독",
+          "type2": "에스퍼",
+          "terastal": "",
+          "item": "슈캐열매",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 190,
+      "rating": 2275.618,
+      "team": [
+        {
+          "id": "0547-00",
+          "name": "엘풍",
+          "form": "",
+          "type1": "풀",
+          "type2": "페어리",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0902-00",
+          "name": "대쓰여너",
+          "form": "수컷의 모습",
+          "type1": "물",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "저주의부적",
+          "category": "一般"
+        },
+        {
+          "id": "0998-00",
+          "name": "드닐레이브",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "얼음",
+          "terastal": "",
+          "item": "드닐레이브나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0376-00",
+          "name": "메타그로스",
+          "form": "",
+          "type1": "강철",
+          "type2": "에스퍼",
+          "terastal": "",
+          "item": "메타그로스나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0479-01",
+          "name": "로토무",
+          "form": "히트로토무",
+          "type1": "전기",
+          "type2": "불꽃",
+          "terastal": "",
+          "item": "먹다남은음식",
           "category": "一般"
         },
         {
@@ -3409,37 +5320,47 @@
       ]
     },
     {
-      "rank": 823,
-      "rating": 2135.741,
+      "rank": 193,
+      "rating": 2275.298,
       "team": [
         {
-          "id": "0428-00",
-          "name": "이어롭",
+          "id": "0812-00",
+          "name": "고릴타",
           "form": "",
-          "type1": "노말",
+          "type1": "풀",
           "type2": "",
           "terastal": "",
-          "item": "이어롭나이트",
+          "item": "기합의띠",
           "category": "一般"
         },
         {
-          "id": "0376-00",
-          "name": "메타그로스",
+          "id": "0448-00",
+          "name": "루카리오",
           "form": "",
-          "type1": "강철",
-          "type2": "에스퍼",
+          "type1": "격투",
+          "type2": "강철",
           "terastal": "",
-          "item": "메타그로스나이트",
+          "item": "ルカリオナイトＺ",
           "category": "一般"
         },
         {
-          "id": "0445-00",
-          "name": "한카리아스",
+          "id": "0149-00",
+          "name": "망나뇽",
           "form": "",
           "type1": "드래곤",
-          "type2": "땅",
+          "type2": "비행",
           "terastal": "",
-          "item": "구애스카프",
+          "item": "망나뇽나이트",
+          "category": "一般"
+        },
+        {
+          "id": "1018-00",
+          "name": "브리두라스",
+          "form": "",
+          "type1": "강철",
+          "type2": "드래곤",
+          "terastal": "",
+          "item": "먹다남은음식",
           "category": "一般"
         },
         {
@@ -3453,23 +5374,145 @@
           "category": "一般"
         },
         {
-          "id": "0778-00",
-          "name": "따라큐",
-          "form": "둔갑한 모습",
-          "type1": "고스트",
-          "type2": "페어리",
+          "id": "0902-00",
+          "name": "대쓰여너",
+          "form": "수컷의 모습",
+          "type1": "물",
+          "type2": "고스트",
+          "terastal": "",
+          "item": "구애스카프",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 195,
+      "rating": 2275.056,
+      "team": [
+        {
+          "id": "0748-00",
+          "name": "더시마사리",
+          "form": "",
+          "type1": "독",
+          "type2": "물",
+          "terastal": "",
+          "item": "자뭉열매",
+          "category": "一般"
+        },
+        {
+          "id": "0248-00",
+          "name": "마기라스",
+          "form": "",
+          "type1": "바위",
+          "type2": "악",
+          "terastal": "",
+          "item": "유루열매",
+          "category": "一般"
+        },
+        {
+          "id": "0227-00",
+          "name": "무장조",
+          "form": "",
+          "type1": "강철",
+          "type2": "비행",
+          "terastal": "",
+          "item": "유루열매",
+          "category": "一般"
+        },
+        {
+          "id": "0199-01",
+          "name": "야도킹",
+          "form": "가라르의 모습",
+          "type1": "독",
+          "type2": "에스퍼",
+          "terastal": "",
+          "item": "달인의띠",
+          "category": "一般"
+        },
+        {
+          "id": "0154-00",
+          "name": "메가니움",
+          "form": "",
+          "type1": "풀",
+          "type2": "",
+          "terastal": "",
+          "item": "메가니움나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0009-00",
+          "name": "거북왕",
+          "form": "",
+          "type1": "물",
+          "type2": "",
+          "terastal": "",
+          "item": "거북왕나이트",
+          "category": "一般"
+        }
+      ]
+    },
+    {
+      "rank": 196,
+      "rating": 2274.949,
+      "team": [
+        {
+          "id": "0143-00",
+          "name": "잠만보",
+          "form": "",
+          "type1": "노말",
+          "type2": "",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0571-01",
+          "name": "조로아크",
+          "form": "히스이의 모습",
+          "type1": "노말",
+          "type2": "고스트",
           "terastal": "",
           "item": "생명의구슬",
           "category": "一般"
         },
         {
-          "id": "0479-01",
-          "name": "로토무",
-          "form": "히트로토무",
-          "type1": "전기",
+          "id": "0637-00",
+          "name": "불카모스",
+          "form": "",
+          "type1": "벌레",
           "type2": "불꽃",
           "terastal": "",
-          "item": "유루열매",
+          "item": "구애스카프",
+          "category": "一般"
+        },
+        {
+          "id": "0036-00",
+          "name": "픽시",
+          "form": "",
+          "type1": "페어리",
+          "type2": "",
+          "terastal": "",
+          "item": "픽시나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0768-00",
+          "name": "갑주무사",
+          "form": "",
+          "type1": "벌레",
+          "type2": "물",
+          "terastal": "",
+          "item": "갑주무사나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0026-00",
+          "name": "라이츄",
+          "form": "",
+          "type1": "전기",
+          "type2": "",
+          "terastal": "",
+          "item": "ライチュウナイトＹ",
           "category": "一般"
         }
       ]
