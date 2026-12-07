@@ -2,608 +2,608 @@
   "season": "M-8",
   "season_number": 8,
   "rule": "single",
-  "updated_at": "2026-12-05 22:17:37",
-  "team_count": 151,
+  "updated_at": "2026-12-06 22:12:25",
+  "team_count": 153,
   "usage": [
     {
       "id": "0445-00",
       "name": "한카리아스",
       "count": 71,
-      "rate": 47.02
+      "rate": 46.41
     },
     {
       "id": "0730-00",
       "name": "누리레느",
       "count": 51,
-      "rate": 33.77
+      "rate": 33.33
+    },
+    {
+      "id": "1018-00",
+      "name": "브리두라스",
+      "count": 38,
+      "rate": 24.84
     },
     {
       "id": "0450-00",
       "name": "하마돈",
       "count": 36,
-      "rate": 23.84
-    },
-    {
-      "id": "1018-00",
-      "name": "브리두라스",
-      "count": 36,
-      "rate": 23.84
+      "rate": 23.53
     },
     {
       "id": "0768-00",
       "name": "갑주무사",
       "count": 33,
-      "rate": 21.85
+      "rate": 21.57
     },
     {
       "id": "0902-00",
       "name": "대쓰여너",
       "count": 31,
-      "rate": 20.53
+      "rate": 20.26
     },
     {
       "id": "0778-00",
       "name": "따라큐",
       "count": 31,
-      "rate": 20.53
+      "rate": 20.26
     },
     {
       "id": "0448-00",
       "name": "루카리오",
       "count": 30,
-      "rate": 19.87
+      "rate": 19.61
     },
     {
       "id": "0373-00",
       "name": "보만다",
-      "count": 24,
-      "rate": 15.89
+      "count": 25,
+      "rate": 16.34
     },
     {
       "id": "1000-00",
       "name": "타부자고",
       "count": 23,
-      "rate": 15.23
+      "rate": 15.03
     },
     {
       "id": "0149-00",
       "name": "망나뇽",
       "count": 23,
-      "rate": 15.23
+      "rate": 15.03
     },
     {
       "id": "0670-05",
       "name": "플라엣테",
       "count": 23,
-      "rate": 15.23
+      "rate": 15.03
     },
     {
       "id": "0376-00",
       "name": "메타그로스",
       "count": 21,
-      "rate": 13.91
+      "rate": 13.73
     },
     {
       "id": "0006-00",
       "name": "리자몽",
       "count": 20,
-      "rate": 13.25
+      "rate": 13.07
     },
     {
       "id": "0094-00",
       "name": "팬텀",
       "count": 19,
-      "rate": 12.58
+      "rate": 12.42
     },
     {
       "id": "0197-00",
       "name": "블래키",
       "count": 18,
-      "rate": 11.92
+      "rate": 11.76
     },
     {
       "id": "0823-00",
       "name": "아머까오",
       "count": 17,
-      "rate": 11.26
+      "rate": 11.11
     },
     {
       "id": "0998-00",
       "name": "드닐레이브",
       "count": 17,
-      "rate": 11.26
+      "rate": 11.11
     },
     {
       "id": "0970-00",
       "name": "킬라플로르",
       "count": 15,
-      "rate": 9.93
+      "rate": 9.8
     },
     {
       "id": "0952-00",
       "name": "스코빌런",
       "count": 15,
-      "rate": 9.93
+      "rate": 9.8
     },
     {
       "id": "0908-00",
       "name": "마스카나",
       "count": 15,
-      "rate": 9.93
+      "rate": 9.8
     },
     {
       "id": "0876-00",
       "name": "에써르",
       "count": 14,
-      "rate": 9.27
+      "rate": 9.15
     },
     {
       "id": "0812-00",
       "name": "고릴타",
       "count": 14,
-      "rate": 9.27
+      "rate": 9.15
     },
     {
       "id": "0658-00",
       "name": "개굴닌자",
       "count": 13,
-      "rate": 8.61
+      "rate": 8.5
     },
     {
       "id": "0036-00",
       "name": "픽시",
       "count": 12,
-      "rate": 7.95
+      "rate": 7.84
     },
     {
       "id": "0130-00",
       "name": "갸라도스",
       "count": 11,
-      "rate": 7.28
+      "rate": 7.19
     },
     {
       "id": "0748-00",
       "name": "더시마사리",
       "count": 11,
-      "rate": 7.28
+      "rate": 7.19
     },
     {
       "id": "0199-01",
       "name": "야도킹",
       "count": 9,
-      "rate": 5.96
+      "rate": 5.88
+    },
+    {
+      "id": "0503-01",
+      "name": "대검귀",
+      "count": 9,
+      "rate": 5.88
     },
     {
       "id": "0143-00",
       "name": "잠만보",
       "count": 8,
-      "rate": 5.3
+      "rate": 5.23
     },
     {
       "id": "0681-00",
       "name": "킬가르도",
       "count": 8,
-      "rate": 5.3
-    },
-    {
-      "id": "0503-01",
-      "name": "대검귀",
-      "count": 8,
-      "rate": 5.3
+      "rate": 5.23
     },
     {
       "id": "0479-01",
       "name": "로토무",
       "count": 8,
-      "rate": 5.3
+      "rate": 5.23
     },
     {
       "id": "0637-00",
       "name": "불카모스",
       "count": 8,
-      "rate": 5.3
+      "rate": 5.23
+    },
+    {
+      "id": "0132-00",
+      "name": "메타몽",
+      "count": 7,
+      "rate": 4.58
     },
     {
       "id": "0248-00",
       "name": "마기라스",
       "count": 7,
-      "rate": 4.64
+      "rate": 4.58
+    },
+    {
+      "id": "0815-00",
+      "name": "에이스번",
+      "count": 7,
+      "rate": 4.58
     },
     {
       "id": "0937-00",
       "name": "파라블레이즈",
       "count": 7,
-      "rate": 4.64
+      "rate": 4.58
     },
     {
       "id": "0655-00",
       "name": "마폭시",
       "count": 7,
-      "rate": 4.64
+      "rate": 4.58
     },
     {
       "id": "0009-00",
       "name": "거북왕",
       "count": 7,
-      "rate": 4.64
-    },
-    {
-      "id": "0132-00",
-      "name": "메타몽",
-      "count": 6,
-      "rate": 3.97
+      "rate": 4.58
     },
     {
       "id": "0479-02",
       "name": "로토무",
       "count": 6,
-      "rate": 3.97
-    },
-    {
-      "id": "0815-00",
-      "name": "에이스번",
-      "count": 6,
-      "rate": 3.97
+      "rate": 3.92
     },
     {
       "id": "0983-00",
       "name": "대도각참",
       "count": 6,
-      "rate": 3.97
+      "rate": 3.92
     },
     {
       "id": "0635-00",
       "name": "삼삼드래",
       "count": 6,
-      "rate": 3.97
+      "rate": 3.92
     },
     {
       "id": "0257-00",
       "name": "번치코",
       "count": 6,
-      "rate": 3.97
+      "rate": 3.92
     },
     {
       "id": "0398-00",
       "name": "찌르호크",
       "count": 5,
-      "rate": 3.31
+      "rate": 3.27
+    },
+    {
+      "id": "0003-00",
+      "name": "이상해꽃",
+      "count": 5,
+      "rate": 3.27
     },
     {
       "id": "0939-00",
       "name": "찌리배리",
       "count": 5,
-      "rate": 3.31
+      "rate": 3.27
     },
     {
       "id": "0121-00",
       "name": "아쿠스타",
       "count": 5,
-      "rate": 3.31
+      "rate": 3.27
     },
     {
       "id": "0071-00",
       "name": "우츠보트",
       "count": 5,
-      "rate": 3.31
+      "rate": 3.27
     },
     {
       "id": "0428-00",
       "name": "이어롭",
       "count": 5,
-      "rate": 3.31
+      "rate": 3.27
     },
     {
       "id": "0911-00",
       "name": "라우드본",
       "count": 5,
-      "rate": 3.31
+      "rate": 3.27
     },
     {
       "id": "0026-00",
       "name": "라이츄",
       "count": 5,
-      "rate": 3.31
+      "rate": 3.27
     },
     {
       "id": "0212-00",
       "name": "핫삼",
       "count": 5,
-      "rate": 3.31
+      "rate": 3.27
+    },
+    {
+      "id": "0887-00",
+      "name": "드래펄트",
+      "count": 5,
+      "rate": 3.27
+    },
+    {
+      "id": "0279-00",
+      "name": "패리퍼",
+      "count": 5,
+      "rate": 3.27
     },
     {
       "id": "0038-01",
       "name": "나인테일",
       "count": 4,
-      "rate": 2.65
+      "rate": 2.61
     },
     {
       "id": "0903-00",
       "name": "포푸니크",
       "count": 4,
-      "rate": 2.65
+      "rate": 2.61
     },
     {
       "id": "0861-00",
       "name": "오롱털",
       "count": 4,
-      "rate": 2.65
+      "rate": 2.61
     },
     {
       "id": "0571-01",
       "name": "조로아크",
       "count": 4,
-      "rate": 2.65
+      "rate": 2.61
     },
     {
       "id": "0706-01",
       "name": "미끄래곤",
       "count": 4,
-      "rate": 2.65
+      "rate": 2.61
     },
     {
       "id": "0302-00",
       "name": "깜까미",
       "count": 4,
-      "rate": 2.65
+      "rate": 2.61
     },
     {
       "id": "0154-00",
       "name": "메가니움",
       "count": 4,
-      "rate": 2.65
+      "rate": 2.61
     },
     {
       "id": "0227-00",
       "name": "무장조",
       "count": 4,
-      "rate": 2.65
+      "rate": 2.61
     },
     {
       "id": "0956-00",
       "name": "클레스퍼트라",
       "count": 4,
-      "rate": 2.65
+      "rate": 2.61
     },
     {
-      "id": "0887-00",
-      "name": "드래펄트",
+      "id": "0260-00",
+      "name": "대짱이",
       "count": 4,
-      "rate": 2.65
-    },
-    {
-      "id": "0279-00",
-      "name": "패리퍼",
-      "count": 4,
-      "rate": 2.65
+      "rate": 2.61
     },
     {
       "id": "0473-00",
       "name": "맘모꾸리",
       "count": 3,
-      "rate": 1.99
+      "rate": 1.96
     },
     {
       "id": "0115-00",
       "name": "캥카",
       "count": 3,
-      "rate": 1.99
-    },
-    {
-      "id": "0003-00",
-      "name": "이상해꽃",
-      "count": 3,
-      "rate": 1.99
+      "rate": 1.96
     },
     {
       "id": "0700-00",
       "name": "님피아",
       "count": 3,
-      "rate": 1.99
+      "rate": 1.96
     },
     {
       "id": "0395-00",
       "name": "엠페르트",
       "count": 3,
-      "rate": 1.99
+      "rate": 1.96
+    },
+    {
+      "id": "0979-00",
+      "name": "저승갓숭",
+      "count": 3,
+      "rate": 1.96
     },
     {
       "id": "0530-00",
       "name": "몰드류",
       "count": 3,
-      "rate": 1.99
+      "rate": 1.96
     },
     {
       "id": "0547-00",
       "name": "엘풍",
       "count": 3,
-      "rate": 1.99
+      "rate": 1.96
     },
     {
       "id": "0303-00",
       "name": "입치트",
       "count": 3,
-      "rate": 1.99
+      "rate": 1.96
     },
     {
       "id": "0923-00",
       "name": "빠르모트",
       "count": 3,
-      "rate": 1.99
-    },
-    {
-      "id": "0260-00",
-      "name": "대짱이",
-      "count": 3,
-      "rate": 1.99
+      "rate": 1.96
     },
     {
       "id": "0584-00",
       "name": "배바닐라",
       "count": 2,
-      "rate": 1.32
-    },
-    {
-      "id": "0979-00",
-      "name": "저승갓숭",
-      "count": 2,
-      "rate": 1.32
+      "rate": 1.31
     },
     {
       "id": "0858-00",
       "name": "브리무음",
       "count": 2,
-      "rate": 1.32
+      "rate": 1.31
     },
     {
       "id": "0855-00",
       "name": "포트데스",
       "count": 2,
-      "rate": 1.32
+      "rate": 1.31
     },
     {
       "id": "0475-00",
       "name": "엘레이드",
       "count": 2,
-      "rate": 1.32
+      "rate": 1.31
     },
     {
       "id": "0691-00",
       "name": "드래캄",
       "count": 2,
-      "rate": 1.32
+      "rate": 1.31
     },
     {
       "id": "0666-18",
       "name": "비비용",
       "count": 2,
-      "rate": 1.32
+      "rate": 1.31
     },
     {
       "id": "0359-00",
       "name": "앱솔",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0354-00",
       "name": "다크펫",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0350-00",
       "name": "밀로틱",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0752-00",
       "name": "깨비물거미",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0900-00",
       "name": "사마자르",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0545-00",
       "name": "펜드라",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0869-00",
       "name": "마휘핑",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0553-00",
       "name": "악비아르",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0497-00",
       "name": "샤로다",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0758-00",
       "name": "염뉴트",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0282-00",
       "name": "가디안",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0959-00",
       "name": "두드리짱",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0707-00",
       "name": "클레피",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0470-00",
       "name": "리피아",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0038-00",
       "name": "나인테일",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0080-00",
       "name": "야도란",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0930-00",
       "name": "올리르바",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0472-00",
       "name": "글라이온",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0713-00",
       "name": "크레베이스",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0358-00",
       "name": "치렁",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     },
     {
       "id": "0392-00",
       "name": "초염몽",
       "count": 1,
-      "rate": 0.66
+      "rate": 0.65
     }
   ],
   "pokemon": [
@@ -672,6 +672,38 @@
       "top_terastals": []
     },
     {
+      "id": "1018-00",
+      "name": "브리두라스",
+      "top_items": [
+        {
+          "value": "자뭉열매",
+          "count": 9,
+          "rate": 23.68
+        },
+        {
+          "value": "풍선",
+          "count": 6,
+          "rate": 15.79
+        },
+        {
+          "value": "먹다남은음식",
+          "count": 5,
+          "rate": 13.16
+        },
+        {
+          "value": "레드카드",
+          "count": 4,
+          "rate": 10.53
+        },
+        {
+          "value": "구애스카프",
+          "count": 4,
+          "rate": 10.53
+        }
+      ],
+      "top_terastals": []
+    },
+    {
       "id": "0450-00",
       "name": "하마돈",
       "top_items": [
@@ -694,38 +726,6 @@
           "value": "보송보송바위",
           "count": 1,
           "rate": 2.78
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "1018-00",
-      "name": "브리두라스",
-      "top_items": [
-        {
-          "value": "자뭉열매",
-          "count": 9,
-          "rate": 25.0
-        },
-        {
-          "value": "풍선",
-          "count": 6,
-          "rate": 16.67
-        },
-        {
-          "value": "레드카드",
-          "count": 4,
-          "rate": 11.11
-        },
-        {
-          "value": "구애스카프",
-          "count": 4,
-          "rate": 11.11
-        },
-        {
-          "value": "먹다남은음식",
-          "count": 4,
-          "rate": 11.11
         }
       ],
       "top_terastals": []
@@ -829,13 +829,13 @@
       "top_items": [
         {
           "value": "보만다나이트",
-          "count": 23,
-          "rate": 95.83
+          "count": 24,
+          "rate": 96.0
         },
         {
           "value": "구애스카프",
           "count": 1,
-          "rate": 4.17
+          "rate": 4.0
         }
       ],
       "top_terastals": []
@@ -1304,6 +1304,33 @@
       "top_terastals": []
     },
     {
+      "id": "0503-01",
+      "name": "대검귀",
+      "top_items": [
+        {
+          "value": "리샘열매",
+          "count": 4,
+          "rate": 44.44
+        },
+        {
+          "value": "검은안경",
+          "count": 2,
+          "rate": 22.22
+        },
+        {
+          "value": "기합의띠",
+          "count": 2,
+          "rate": 22.22
+        },
+        {
+          "value": "자뭉열매",
+          "count": 1,
+          "rate": 11.11
+        }
+      ],
+      "top_terastals": []
+    },
+    {
       "id": "0143-00",
       "name": "잠만보",
       "top_items": [
@@ -1336,33 +1363,6 @@
         },
         {
           "value": "생명의구슬",
-          "count": 1,
-          "rate": 12.5
-        },
-        {
-          "value": "기합의띠",
-          "count": 1,
-          "rate": 12.5
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0503-01",
-      "name": "대검귀",
-      "top_items": [
-        {
-          "value": "리샘열매",
-          "count": 4,
-          "rate": 50.0
-        },
-        {
-          "value": "검은안경",
-          "count": 2,
-          "rate": 25.0
-        },
-        {
-          "value": "자뭉열매",
           "count": 1,
           "rate": 12.5
         },
@@ -1424,6 +1424,28 @@
       "top_terastals": []
     },
     {
+      "id": "0132-00",
+      "name": "메타몽",
+      "top_items": [
+        {
+          "value": "구애스카프",
+          "count": 3,
+          "rate": 42.86
+        },
+        {
+          "value": "레드카드",
+          "count": 3,
+          "rate": 42.86
+        },
+        {
+          "value": "기합의띠",
+          "count": 1,
+          "rate": 14.29
+        }
+      ],
+      "top_terastals": []
+    },
+    {
       "id": "0248-00",
       "name": "마기라스",
       "top_items": [
@@ -1441,6 +1463,28 @@
           "value": "유루열매",
           "count": 1,
           "rate": 14.29
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0815-00",
+      "name": "에이스번",
+      "top_items": [
+        {
+          "value": "광각렌즈",
+          "count": 3,
+          "rate": 42.86
+        },
+        {
+          "value": "기합의띠",
+          "count": 2,
+          "rate": 28.57
+        },
+        {
+          "value": "구애스카프",
+          "count": 2,
+          "rate": 28.57
         }
       ],
       "top_terastals": []
@@ -1497,28 +1541,6 @@
       "top_terastals": []
     },
     {
-      "id": "0132-00",
-      "name": "메타몽",
-      "top_items": [
-        {
-          "value": "레드카드",
-          "count": 3,
-          "rate": 50.0
-        },
-        {
-          "value": "구애스카프",
-          "count": 2,
-          "rate": 33.33
-        },
-        {
-          "value": "기합의띠",
-          "count": 1,
-          "rate": 16.67
-        }
-      ],
-      "top_terastals": []
-    },
-    {
       "id": "0479-02",
       "name": "로토무",
       "top_items": [
@@ -1536,28 +1558,6 @@
           "value": "유루열매",
           "count": 1,
           "rate": 16.67
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0815-00",
-      "name": "에이스번",
-      "top_items": [
-        {
-          "value": "기합의띠",
-          "count": 2,
-          "rate": 33.33
-        },
-        {
-          "value": "구애스카프",
-          "count": 2,
-          "rate": 33.33
-        },
-        {
-          "value": "광각렌즈",
-          "count": 2,
-          "rate": 33.33
         }
       ],
       "top_terastals": []
@@ -1639,6 +1639,18 @@
       "top_items": [
         {
           "value": "찌르호크나이트",
+          "count": 5,
+          "rate": 100.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0003-00",
+      "name": "이상해꽃",
+      "top_items": [
+        {
+          "value": "이상해꽃나이트",
           "count": 5,
           "rate": 100.0
         }
@@ -1760,6 +1772,45 @@
           "value": "핫삼나이트",
           "count": 2,
           "rate": 40.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0887-00",
+      "name": "드래펄트",
+      "top_items": [
+        {
+          "value": "기합의띠",
+          "count": 2,
+          "rate": 40.0
+        },
+        {
+          "value": "생명의구슬",
+          "count": 2,
+          "rate": 40.0
+        },
+        {
+          "value": "빛의점토",
+          "count": 1,
+          "rate": 20.0
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0279-00",
+      "name": "패리퍼",
+      "top_items": [
+        {
+          "value": "축축한바위",
+          "count": 4,
+          "rate": 80.0
+        },
+        {
+          "value": "자뭉열매",
+          "count": 1,
+          "rate": 20.0
         }
       ],
       "top_terastals": []
@@ -1923,40 +1974,13 @@
       "top_terastals": []
     },
     {
-      "id": "0887-00",
-      "name": "드래펄트",
+      "id": "0260-00",
+      "name": "대짱이",
       "top_items": [
         {
-          "value": "생명의구슬",
-          "count": 2,
-          "rate": 50.0
-        },
-        {
-          "value": "빛의점토",
-          "count": 1,
-          "rate": 25.0
-        },
-        {
-          "value": "기합의띠",
-          "count": 1,
-          "rate": 25.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0279-00",
-      "name": "패리퍼",
-      "top_items": [
-        {
-          "value": "축축한바위",
-          "count": 3,
-          "rate": 75.0
-        },
-        {
-          "value": "자뭉열매",
-          "count": 1,
-          "rate": 25.0
+          "value": "대짱이나이트",
+          "count": 4,
+          "rate": 100.0
         }
       ],
       "top_terastals": []
@@ -1979,18 +2003,6 @@
       "top_items": [
         {
           "value": "캥카나이트",
-          "count": 3,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0003-00",
-      "name": "이상해꽃",
-      "top_items": [
-        {
-          "value": "이상해꽃나이트",
           "count": 3,
           "rate": 100.0
         }
@@ -2025,6 +2037,23 @@
         },
         {
           "value": "슈캐열매",
+          "count": 1,
+          "rate": 33.33
+        }
+      ],
+      "top_terastals": []
+    },
+    {
+      "id": "0979-00",
+      "name": "저승갓숭",
+      "top_items": [
+        {
+          "value": "자뭉열매",
+          "count": 2,
+          "rate": 66.67
+        },
+        {
+          "value": "전기구슬",
           "count": 1,
           "rate": 33.33
         }
@@ -2090,35 +2119,11 @@
       "top_terastals": []
     },
     {
-      "id": "0260-00",
-      "name": "대짱이",
-      "top_items": [
-        {
-          "value": "대짱이나이트",
-          "count": 3,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
       "id": "0584-00",
       "name": "배바닐라",
       "top_items": [
         {
           "value": "빛의점토",
-          "count": 2,
-          "rate": 100.0
-        }
-      ],
-      "top_terastals": []
-    },
-    {
-      "id": "0979-00",
-      "name": "저승갓숭",
-      "top_items": [
-        {
-          "value": "자뭉열매",
           "count": 2,
           "rate": 100.0
         }
@@ -4501,6 +4506,72 @@
       ]
     },
     {
+      "rank": 90,
+      "rating": 2325.216,
+      "team": [
+        {
+          "id": "0373-00",
+          "name": "보만다",
+          "form": "",
+          "type1": "드래곤",
+          "type2": "비행",
+          "terastal": "",
+          "item": "보만다나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0132-00",
+          "name": "메타몽",
+          "form": "",
+          "type1": "노말",
+          "type2": "",
+          "terastal": "",
+          "item": "구애스카프",
+          "category": "一般"
+        },
+        {
+          "id": "0815-00",
+          "name": "에이스번",
+          "form": "",
+          "type1": "불꽃",
+          "type2": "",
+          "terastal": "",
+          "item": "광각렌즈",
+          "category": "一般"
+        },
+        {
+          "id": "1018-00",
+          "name": "브리두라스",
+          "form": "",
+          "type1": "강철",
+          "type2": "드래곤",
+          "terastal": "",
+          "item": "먹다남은음식",
+          "category": "一般"
+        },
+        {
+          "id": "0003-00",
+          "name": "이상해꽃",
+          "form": "",
+          "type1": "풀",
+          "type2": "독",
+          "terastal": "",
+          "item": "이상해꽃나이트",
+          "category": "一般"
+        },
+        {
+          "id": "0503-01",
+          "name": "대검귀",
+          "form": "히스이의 모습",
+          "type1": "물",
+          "type2": "악",
+          "terastal": "",
+          "item": "기합의띠",
+          "category": "一般"
+        }
+      ]
+    },
+    {
       "rank": 91,
       "rating": 2325.129,
       "team": [
@@ -5684,72 +5755,6 @@
           "type2": "강철",
           "terastal": "",
           "item": "핫삼나이트",
-          "category": "一般"
-        }
-      ]
-    },
-    {
-      "rank": 161,
-      "rating": 2280.564,
-      "team": [
-        {
-          "id": "0450-00",
-          "name": "하마돈",
-          "form": "",
-          "type1": "땅",
-          "type2": "",
-          "terastal": "",
-          "item": "자뭉열매",
-          "category": "一般"
-        },
-        {
-          "id": "0373-00",
-          "name": "보만다",
-          "form": "",
-          "type1": "드래곤",
-          "type2": "비행",
-          "terastal": "",
-          "item": "보만다나이트",
-          "category": "一般"
-        },
-        {
-          "id": "1000-00",
-          "name": "타부자고",
-          "form": "",
-          "type1": "강철",
-          "type2": "고스트",
-          "terastal": "",
-          "item": "먹다남은음식",
-          "category": "一般"
-        },
-        {
-          "id": "0730-00",
-          "name": "누리레느",
-          "form": "",
-          "type1": "물",
-          "type2": "페어리",
-          "terastal": "",
-          "item": "유루열매",
-          "category": "一般"
-        },
-        {
-          "id": "0448-00",
-          "name": "루카리오",
-          "form": "",
-          "type1": "격투",
-          "type2": "강철",
-          "terastal": "",
-          "item": "루카리오나이트",
-          "category": "一般"
-        },
-        {
-          "id": "0812-00",
-          "name": "고릴타",
-          "form": "",
-          "type1": "풀",
-          "type2": "",
-          "terastal": "",
-          "item": "기적의씨",
           "category": "一般"
         }
       ]
